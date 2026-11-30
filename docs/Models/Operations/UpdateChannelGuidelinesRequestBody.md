@@ -1,0 +1,8 @@
+# UpdateChannelGuidelinesRequestBody
+
+
+## Fields
+
+| Field                                                                                                                                       | Type                                                                                                                                        | Required                                                                                                                                    | Description                                                                                                                                 |
+| ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `guidelines`                                                                                                                                | array<[Operations\UpdateChannelGuidelinesGuideline](../../Models/Operations/UpdateChannelGuidelinesGuideline.md)>                           | :heavy_check_mark:                                                                                                                          | The guidelines to add, change or delete. Guidelines you leave out stay as they are. All changes are saved together, or none when one fails. |

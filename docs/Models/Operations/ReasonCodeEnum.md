@@ -16,3 +16,6 @@
 | `RuleFallback`      | rule_fallback       |
 | `ClientOverride`    | client_override     |
 | `CasebookMatch`     | casebook_match      |
+| `CampaignDrift`     | campaign_drift      |
+| `CampaignPaused`    | campaign_paused     |
+| `BrandBlock`        | brand_block         |

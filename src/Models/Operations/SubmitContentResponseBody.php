@@ -95,6 +95,16 @@ class SubmitContentResponseBody
     public ?array $errors = null;
 
     /**
+     * What the campaign add-on found for this message. Only in the response when the request names a campaign and the add-on is switched on for the project. Null when the campaign is new with this message. Reports what was found; whether it decided the outcome is shown in `recommendation`.
+     *
+     * @var ?\ModerationApi\Models\Operations\CampaignResponse $campaign
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('campaign')]
+    #[\Speakeasy\Serializer\Annotation\Type('\ModerationApi\Models\Operations\CampaignResponse|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?CampaignResponse $campaign = null;
+
+    /**
      * @param  \ModerationApi\Models\Operations\ContentResponse  $content
      * @param  \ModerationApi\Models\Operations\Evaluation  $evaluation
      * @param  \ModerationApi\Models\Operations\Recommendation  $recommendation
@@ -104,9 +114,10 @@ class SubmitContentResponseBody
      * @param  ?\ModerationApi\Models\Operations\SubmitContentAuthor  $author
      * @param  ?\ModerationApi\Models\Operations\Casebook  $casebook
      * @param  ?array<\ModerationApi\Models\Operations\Error>  $errors
+     * @param  ?\ModerationApi\Models\Operations\CampaignResponse  $campaign
      * @phpstan-pure
      */
-    public function __construct(ContentResponse $content, Evaluation $evaluation, Recommendation $recommendation, array $policies, array $insights, Meta $meta, ?SubmitContentAuthor $author = null, ?Casebook $casebook = null, ?array $errors = null)
+    public function __construct(ContentResponse $content, Evaluation $evaluation, Recommendation $recommendation, array $policies, array $insights, Meta $meta, ?SubmitContentAuthor $author = null, ?Casebook $casebook = null, ?array $errors = null, ?CampaignResponse $campaign = null)
     {
         $this->content = $content;
         $this->evaluation = $evaluation;
@@ -117,5 +128,6 @@ class SubmitContentResponseBody
         $this->author = $author;
         $this->casebook = $casebook;
         $this->errors = $errors;
+        $this->campaign = $campaign;
     }
 }

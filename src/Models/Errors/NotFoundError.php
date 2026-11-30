@@ -32,8 +32,11 @@ class NotFoundError
      * - `queue_item_not_found`: The queue item does not exist in the project.
      * - `wordlist_not_found`: The wordlist does not exist.
      * - `webhook_not_found`: The webhook does not exist.
+     * - `rule_not_found`: The rule does not exist.
      * - `project_not_found`: The project does not exist.
      * - `channel_not_found`: The channel does not exist.
+     * - `campaign_not_found`: The campaign does not exist.
+     * - `brand_not_found`: The brand does not exist.
      *
      * @var \ModerationApi\Models\Components\NotFoundErrorCode $code
      */

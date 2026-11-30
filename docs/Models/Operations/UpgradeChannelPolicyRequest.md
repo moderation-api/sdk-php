@@ -1,0 +1,9 @@
+# UpgradeChannelPolicyRequest
+
+
+## Fields
+
+| Field                                                                                                     | Type                                                                                                      | Required                                                                                                  | Description                                                                                               |
+| --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| `id`                                                                                                      | *string*                                                                                                  | :heavy_check_mark:                                                                                        | The ID of the channel.                                                                                    |
+| `policyId`                                                                                                | [Operations\PolicyId](../../Models/Operations/PolicyId.md)                                                | :heavy_check_mark:                                                                                        | The ID of the legacy policy, for example `illicit_alcohol`. Policies with an `upgradeTo` can be upgraded. |
