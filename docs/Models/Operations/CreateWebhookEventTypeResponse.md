@@ -16,3 +16,12 @@
 | `AuthorUpdated`            | AUTHOR_UPDATED             |
 | `AuthorTrustLevelChanged`  | AUTHOR_TRUST_LEVEL_CHANGED |
 | `AuthorAction`             | AUTHOR_ACTION              |
+| `CampaignPaused`           | CAMPAIGN_PAUSED            |
+| `CampaignResumed`          | CAMPAIGN_RESUMED           |
+| `BrandBlocked`             | BRAND_BLOCKED              |
+| `BrandEnabled`             | BRAND_ENABLED              |
+| `CampaignClusterNew`       | CAMPAIGN_CLUSTER_NEW       |
+| `CampaignClusterAllowed`   | CAMPAIGN_CLUSTER_ALLOWED   |
+| `CampaignClusterRejected`  | CAMPAIGN_CLUSTER_REJECTED  |
+| `CampaignNewBrandName`     | CAMPAIGN_NEW_BRAND_NAME    |
+| `CampaignNewWebsite`       | CAMPAIGN_NEW_WEBSITE       |
