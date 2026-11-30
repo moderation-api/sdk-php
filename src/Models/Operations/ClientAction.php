@@ -15,11 +15,11 @@ class ClientAction
     /**
      * Your recommendation for the content: allow, review, or reject.
      *
-     * @var \ModerationApi\Models\Operations\ActionRequest $action
+     * @var \ModerationApi\Models\Operations\ClientActionAction $action
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('action')]
-    #[\Speakeasy\Serializer\Annotation\Type('\ModerationApi\Models\Operations\ActionRequest')]
-    public ActionRequest $action;
+    #[\Speakeasy\Serializer\Annotation\Type('\ModerationApi\Models\Operations\ClientActionAction')]
+    public ClientActionAction $action;
 
     /**
      * How your recommendation combines with ours. Defaults to 'escalate', which only applies it when stricter than ours; 'override' replaces ours outright.
@@ -50,13 +50,13 @@ class ClientAction
     public ?string $reason = null;
 
     /**
-     * @param  \ModerationApi\Models\Operations\ActionRequest  $action
+     * @param  \ModerationApi\Models\Operations\ClientActionAction  $action
      * @param  ?\ModerationApi\Models\Operations\Behavior  $behavior
      * @param  ?string  $source
      * @param  ?string  $reason
      * @phpstan-pure
      */
-    public function __construct(ActionRequest $action, ?Behavior $behavior = null, ?string $source = null, ?string $reason = null)
+    public function __construct(ClientActionAction $action, ?Behavior $behavior = null, ?string $source = null, ?string $reason = null)
     {
         $this->action = $action;
         $this->behavior = $behavior;

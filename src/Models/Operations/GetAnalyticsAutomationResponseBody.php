@@ -104,10 +104,10 @@ class GetAnalyticsAutomationResponseBody
     /**
      * The rules that settled flagged requests without review, largest first. The 5 largest have their own entry. The casebook is one of the rules.
      *
-     * @var array<\ModerationApi\Models\Operations\Rule> $rules
+     * @var array<\ModerationApi\Models\Operations\GetAnalyticsAutomationRule> $rules
      */
     #[\Speakeasy\Serializer\Annotation\SerializedName('rules')]
-    #[\Speakeasy\Serializer\Annotation\Type('array<\ModerationApi\Models\Operations\Rule>')]
+    #[\Speakeasy\Serializer\Annotation\Type('array<\ModerationApi\Models\Operations\GetAnalyticsAutomationRule>')]
     public array $rules;
 
     /**
@@ -137,7 +137,7 @@ class GetAnalyticsAutomationResponseBody
      * @param  int  $reviewsResolvedWithoutDecision
      * @param  int  $reviewsUnresolved
      * @param  int  $casebookOverrulings
-     * @param  array<\ModerationApi\Models\Operations\Rule>  $rules
+     * @param  array<\ModerationApi\Models\Operations\GetAnalyticsAutomationRule>  $rules
      * @param  ?string  $channelId
      * @param  ?float  $automationRate
      * @phpstan-pure

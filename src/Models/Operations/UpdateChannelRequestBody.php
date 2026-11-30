@@ -150,6 +150,62 @@ class UpdateChannelRequestBody
     public ?bool $spreadFrames = null;
 
     /**
+     * `FIRST_MATCH`: the first matching rule, by priority, decides the action. `MOST_RESTRICTIVE`: every matching rule counts, and the strictest action wins.
+     *
+     * @var ?\ModerationApi\Models\Operations\RuleEvaluationMode $ruleEvaluationMode
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('ruleEvaluationMode')]
+    #[\Speakeasy\Serializer\Annotation\Type('\ModerationApi\Models\Operations\RuleEvaluationMode|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?RuleEvaluationMode $ruleEvaluationMode = null;
+
+    /**
+     * The action when no rule matches.
+     *
+     * @var ?\ModerationApi\Models\Operations\RuleDefaultAction $ruleDefaultAction
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('ruleDefaultAction')]
+    #[\Speakeasy\Serializer\Annotation\Type('\ModerationApi\Models\Operations\RuleDefaultAction|null')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?RuleDefaultAction $ruleDefaultAction = null;
+
+    /**
+     * Whether the severity score decides the action after the custom rules: reject at `severityThresholdBlock`, review at `severityThresholdReview`.
+     *
+     * @var ?bool $severityTriageEnabled
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('severityTriageEnabled')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $severityTriageEnabled = null;
+
+    /**
+     * The severity score (0 to 100) at which content goes to review.
+     *
+     * @var ?int $severityThresholdReview
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('severityThresholdReview')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?int $severityThresholdReview = null;
+
+    /**
+     * The severity score (0 to 100) at which content is rejected.
+     *
+     * @var ?int $severityThresholdBlock
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('severityThresholdBlock')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?int $severityThresholdBlock = null;
+
+    /**
+     * Whether the project's casebook (past moderator decisions on similar content) decides the action on this channel. Needs a plan with the casebook.
+     *
+     * @var ?bool $casebookRuleEnabled
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('casebookRuleEnabled')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?bool $casebookRuleEnabled = null;
+
+    /**
      * The channel's description.
      *
      * @var ?string $description
@@ -157,6 +213,15 @@ class UpdateChannelRequestBody
     #[\Speakeasy\Serializer\Annotation\SerializedName('description')]
     #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
     public ?string $description = null;
+
+    /**
+     * Where the casebook rule runs: the number of custom rules that run before it. Null runs it after all custom rules, just before severity triage.
+     *
+     * @var ?int $casebookRulePosition
+     */
+    #[\Speakeasy\Serializer\Annotation\SerializedName('casebookRulePosition')]
+    #[\Speakeasy\Serializer\Annotation\SkipWhenNull]
+    public ?int $casebookRulePosition = null;
 
     /**
      * @param  ?string  $name
@@ -174,10 +239,17 @@ class UpdateChannelRequestBody
      * @param  ?float  $frameCaptureInterval
      * @param  ?int  $maxFramesPerVideo
      * @param  ?bool  $spreadFrames
+     * @param  ?\ModerationApi\Models\Operations\RuleEvaluationMode  $ruleEvaluationMode
+     * @param  ?\ModerationApi\Models\Operations\RuleDefaultAction  $ruleDefaultAction
+     * @param  ?bool  $severityTriageEnabled
+     * @param  ?int  $severityThresholdReview
+     * @param  ?int  $severityThresholdBlock
+     * @param  ?bool  $casebookRuleEnabled
      * @param  ?string  $description
+     * @param  ?int  $casebookRulePosition
      * @phpstan-pure
      */
-    public function __construct(?string $name = null, ?string $key = null, ?UpdateChannelContentType $contentType = null, ?FlaggingMode $flaggingMode = null, ?bool $contextEnabled = null, ?bool $enableImageModeration = null, ?bool $enableVideoModeration = null, ?bool $enableAudioModeration = null, ?bool $enableVoiceModeration = null, ?bool $includeTranscriptInResponse = null, ?TranscriptionQuality $transcriptionQuality = null, ?bool $unicodeSpoofDetectionEnabled = null, ?float $frameCaptureInterval = null, ?int $maxFramesPerVideo = null, ?bool $spreadFrames = null, ?string $description = null)
+    public function __construct(?string $name = null, ?string $key = null, ?UpdateChannelContentType $contentType = null, ?FlaggingMode $flaggingMode = null, ?bool $contextEnabled = null, ?bool $enableImageModeration = null, ?bool $enableVideoModeration = null, ?bool $enableAudioModeration = null, ?bool $enableVoiceModeration = null, ?bool $includeTranscriptInResponse = null, ?TranscriptionQuality $transcriptionQuality = null, ?bool $unicodeSpoofDetectionEnabled = null, ?float $frameCaptureInterval = null, ?int $maxFramesPerVideo = null, ?bool $spreadFrames = null, ?RuleEvaluationMode $ruleEvaluationMode = null, ?RuleDefaultAction $ruleDefaultAction = null, ?bool $severityTriageEnabled = null, ?int $severityThresholdReview = null, ?int $severityThresholdBlock = null, ?bool $casebookRuleEnabled = null, ?string $description = null, ?int $casebookRulePosition = null)
     {
         $this->name = $name;
         $this->key = $key;
@@ -194,6 +266,13 @@ class UpdateChannelRequestBody
         $this->frameCaptureInterval = $frameCaptureInterval;
         $this->maxFramesPerVideo = $maxFramesPerVideo;
         $this->spreadFrames = $spreadFrames;
+        $this->ruleEvaluationMode = $ruleEvaluationMode;
+        $this->ruleDefaultAction = $ruleDefaultAction;
+        $this->severityTriageEnabled = $severityTriageEnabled;
+        $this->severityThresholdReview = $severityThresholdReview;
+        $this->severityThresholdBlock = $severityThresholdBlock;
+        $this->casebookRuleEnabled = $casebookRuleEnabled;
         $this->description = $description;
+        $this->casebookRulePosition = $casebookRulePosition;
     }
 }

@@ -1,0 +1,10 @@
+# GetChannelPoliciesResponseBody
+
+Policies retrieved successfully
+
+
+## Fields
+
+| Field                                                                                                                                               | Type                                                                                                                                                | Required                                                                                                                                            | Description                                                                                                                                         |
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `policies`                                                                                                                                          | array<[Components\ChannelPolicy](../../Models/Components/ChannelPolicy.md)>                                                                         | :heavy_check_mark:                                                                                                                                  | Every policy the channel can use, on and off. Policies that are off show their default settings. Guidelines and wordlists have their own endpoints. |

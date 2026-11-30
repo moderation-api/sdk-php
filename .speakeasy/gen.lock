@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 0199302d-9d48-4081-a021-a66e7a11ce41
 management:
-  docChecksum: 29c7bb10b9655dcfe925eacf9d5f4758
+  docChecksum: 44e03b2ba8e1cfb8a7b1a43f77e7e69a
   docVersion: 1.1.0
   speakeasyVersion: internal
   generationVersion: internal
-  releaseVersion: 1.4.0
-  configChecksum: 8dd588e2f67e2feb90c248cfac22e589
+  releaseVersion: 1.5.0
+  configChecksum: 89b0ece60d4724cedee3ea727e567e05
   repoURL: https://github.com/moderation-api/sdk-php
   installationURL: https://github.com/moderation-api/sdk-php.git
   published: true
@@ -38,11 +38,23 @@ trackedFiles:
   docs/Models/Components/AuthenticationErrorCode.md:
     last_write_checksum: sha1:77a5b839e6e9801a15872fd82d47fd77651016c5
   docs/Models/Components/BadRequestErrorCode.md:
-    last_write_checksum: sha1:e0aa4e35fcb0f270d6680f0b52ae47f2fc7b107c
+    last_write_checksum: sha1:d2b0aec433c1fe15a856df45554e89404076aa52
   docs/Models/Components/Block.md:
     last_write_checksum: sha1:334b51a56857c865c3777021eef19c61b8e41b37
   docs/Models/Components/Channel.md:
-    last_write_checksum: sha1:33d790dc12cb7b6d10d6ae5bd5110cf0233569bd
+    last_write_checksum: sha1:8357029fc85cd26b6fefe9368443eafc37aa0dee
+  docs/Models/Components/ChannelGuideline.md:
+    last_write_checksum: sha1:d3cdcf82db003eb5b8d3e8731414a3f64adf33bb
+  docs/Models/Components/ChannelPolicy.md:
+    last_write_checksum: sha1:eaf98b18bf45c21f56e785b81c2566886fada949
+  docs/Models/Components/ChannelPolicyType.md:
+    last_write_checksum: sha1:7a57cac62397a1257f061f1a6ffc56e0ddd1099c
+  docs/Models/Components/ChannelWordlist.md:
+    last_write_checksum: sha1:f97d37139211192bb77a2f04d697c59c2bd127b9
+  docs/Models/Components/ChannelWordlistType.md:
+    last_write_checksum: sha1:e3d8def9df62f36eed207522875b6ccffbd45a16
+  docs/Models/Components/Condition.md:
+    last_write_checksum: sha1:ace1babdfcae026aae355cb94284bc56275e4913
   docs/Models/Components/ConflictErrorCode.md:
     last_write_checksum: sha1:67bcc75dc0de541565f63e946d408096d81b4af4
   docs/Models/Components/ContentType.md:
@@ -51,6 +63,8 @@ trackedFiles:
     last_write_checksum: sha1:80d6d96406ae6a65012a254f9568338395386fb4
   docs/Models/Components/FlaggingMode.md:
     last_write_checksum: sha1:84d7586419914429a7cd64c837e54bc49896d39d
+  docs/Models/Components/Format.md:
+    last_write_checksum: sha1:d4cc4a21ec9629152ffbec2356a9ae09cde75f48
   docs/Models/Components/InternalServerErrorCode.md:
     last_write_checksum: sha1:e1185db311ed62be4492b54700ab93d52c405994
   docs/Models/Components/Label.md:
@@ -60,13 +74,13 @@ trackedFiles:
   docs/Models/Components/Metrics.md:
     last_write_checksum: sha1:cee03a66b63be4a1ccb2291f3000ed4f3ec1b70f
   docs/Models/Components/NotFoundErrorCode.md:
-    last_write_checksum: sha1:44d3ef880fa39aed1c3306b4d053687da9730052
+    last_write_checksum: sha1:ef14a07b4ffe346d1203933dc6dc5d9c11ac0246
   docs/Models/Components/Pagination.md:
     last_write_checksum: sha1:707a82c6db4d540c11903e6343172c1f79e84e08
   docs/Models/Components/Path.md:
     last_write_checksum: sha1:59349a1104bace372a506492f859db94df29d333
   docs/Models/Components/PermissionDeniedErrorCode.md:
-    last_write_checksum: sha1:8d2215f0f16d48c277c84e25b3534fc17dd3498f
+    last_write_checksum: sha1:b68a7dfc2bebb0edddf0d6fdef113086f76bcd36
   docs/Models/Components/Project.md:
     last_write_checksum: sha1:4e1138762d9b1c2535fcc30a738c33f367446552
   docs/Models/Components/ProjectApiKey.md:
@@ -121,6 +135,34 @@ trackedFiles:
     last_write_checksum: sha1:c266e1bff11bcdfcd9b582c21dfafee0aefbaf8b
   docs/Models/Components/RiskEvaluation.md:
     last_write_checksum: sha1:2c6086d3c5f78f88dae6b4f3e5012fc433f8c4ce
+  docs/Models/Components/Rule.md:
+    last_write_checksum: sha1:43b862e9473f7da57ee653f2c364a9713d60f15a
+  docs/Models/Components/RuleAction.md:
+    last_write_checksum: sha1:490f81f8d20e5b19187cfeeb196fd911018e6df9
+  docs/Models/Components/RuleCondition.md:
+    last_write_checksum: sha1:31e4acfd97a01e78bec3822a89989afa154c9541
+  docs/Models/Components/RuleConditionOperator.md:
+    last_write_checksum: sha1:3878db7f86ea9e741adc6f67fcca533ada60730d
+  docs/Models/Components/RuleConditionValue1.md:
+    last_write_checksum: sha1:9de6f479e0593c7b15093c43cd1bf873bff082ea
+  docs/Models/Components/RuleConditionValue2.md:
+    last_write_checksum: sha1:0a770e02dc6cdace12fdd2a3d222f6bdc86acb17
+  docs/Models/Components/RuleDefaultAction.md:
+    last_write_checksum: sha1:9cbadceab6269ab81211af6703ad8faa561d4d70
+  docs/Models/Components/RuleEvaluationMode.md:
+    last_write_checksum: sha1:56e124636cf2d1e79d0df1b875580be659a35b97
+  docs/Models/Components/RuleField.md:
+    last_write_checksum: sha1:0bc91ee2bdf6ba0f4825beaaaa5ab45f521f7c22
+  docs/Models/Components/RuleFieldOperator.md:
+    last_write_checksum: sha1:b97d8afbf1422c9850973c76d20b44113f571b29
+  docs/Models/Components/RuleFieldType.md:
+    last_write_checksum: sha1:d94ef7aa443a76f26e7d3eb4e123266af9e9855c
+  docs/Models/Components/RuleOperator.md:
+    last_write_checksum: sha1:17737f888135d3fc3144455eeda84af9a9b25e29
+  docs/Models/Components/RuleValue1.md:
+    last_write_checksum: sha1:e5c993a60882fc4ab104ed3456cef8e3f90ade4e
+  docs/Models/Components/RuleValue2.md:
+    last_write_checksum: sha1:ac7277364290b0545e3b277c62dbbcb27aad3cde
   docs/Models/Components/Security.md:
     last_write_checksum: sha1:268135d3f09db0fbcceecc8523339abbc09eea2e
   docs/Models/Components/TranscriptionQuality.md:
@@ -130,21 +172,21 @@ trackedFiles:
   docs/Models/Errors/AuthenticationError.md:
     last_write_checksum: sha1:19eddc52faa3565fd9b66d39b55e727711eb5b12
   docs/Models/Errors/BadRequestError.md:
-    last_write_checksum: sha1:6f3813c727556ab141601f80f10693ff24e90292
+    last_write_checksum: sha1:b521d85988c204906cc8e1c3eca8749e70031f0d
   docs/Models/Errors/ConflictError.md:
     last_write_checksum: sha1:b1c7a7a062a6822a0604151f257f401afd969c41
   docs/Models/Errors/InternalServerError.md:
     last_write_checksum: sha1:c3bd0ababafac0c146d2111a72a7dade78719f7b
   docs/Models/Errors/NotFoundError.md:
-    last_write_checksum: sha1:2a10580ecacc2b0bae27789a3c3497c45af759b6
+    last_write_checksum: sha1:5f553f073af9105fe32fc231df1fef99f605aebd
   docs/Models/Errors/PermissionDeniedError.md:
-    last_write_checksum: sha1:06856791f3e1f92a4be0a82835dad3d7718bbf6b
+    last_write_checksum: sha1:a0ae0b6b515cec98429de7990fcf79c5fc8a8738
   docs/Models/Errors/RateLimitError.md:
     last_write_checksum: sha1:2b85021bb6d8241e9989a5ba52ed3a24c988de8d
-  docs/Models/Operations/ActionRequest.md:
-    last_write_checksum: sha1:5ac714a0d1c0f2c91ae7a3e650a4313bb615cd0b
   docs/Models/Operations/ActionResponse.md:
     last_write_checksum: sha1:044ab5c096f16e2af66549f512e996542d36f43d
+  docs/Models/Operations/Actual.md:
+    last_write_checksum: sha1:2e6dd4d36bcb6a8ac98ad28c04dcf4d527cbcb0d
   docs/Models/Operations/AddWordlistWordsRequest.md:
     last_write_checksum: sha1:fc1b67e5871bd65e38ac505a624742cbcbd4cd6e
   docs/Models/Operations/AddWordlistWordsRequestBody.md:
@@ -185,8 +227,16 @@ trackedFiles:
     last_write_checksum: sha1:3f22ff567de13be79ddd48d29f7a0baf4fe418d7
   docs/Models/Operations/BrandImpersonation.md:
     last_write_checksum: sha1:419b97d0825dbb7453231033af20b5190982c7ad
+  docs/Models/Operations/BrandStatus.md:
+    last_write_checksum: sha1:930023e0b634dcb82073f0a7b4a11ac466d07bbf
   docs/Models/Operations/Bucket.md:
     last_write_checksum: sha1:1867b617a44abdb166764828dfdedd7c741cd976
+  docs/Models/Operations/CampaignRequest.md:
+    last_write_checksum: sha1:865433f41bf2f44c14a3dc21a1618f8b9a0c3b3e
+  docs/Models/Operations/CampaignResponse.md:
+    last_write_checksum: sha1:f5415496c0a9ba740305d565eff44ff74f5aca98
+  docs/Models/Operations/CampaignStatus.md:
+    last_write_checksum: sha1:339b0687039a2ef149b147a7e02e244cc84afa08
   docs/Models/Operations/Cannabis.md:
     last_write_checksum: sha1:766668c446499638a04316f33f281a93575e8708
   docs/Models/Operations/Casebook.md:
@@ -198,7 +248,13 @@ trackedFiles:
   docs/Models/Operations/ClassifierOutput.md:
     last_write_checksum: sha1:62a5d56b2884a8ed58ec7a0dd899d254441128f7
   docs/Models/Operations/ClientAction.md:
-    last_write_checksum: sha1:f7a802e4e7742bbe296b53f3165e4a19ab4b9f88
+    last_write_checksum: sha1:972c57199cb5f1b331cc85ecc770abb07dadf611
+  docs/Models/Operations/ClientActionAction.md:
+    last_write_checksum: sha1:45bcf0a09cbe9787178a64020762af2a00c2777f
+  docs/Models/Operations/Cluster.md:
+    last_write_checksum: sha1:b06cafc35a887cdad17b2644986b215a9341a2b4
+  docs/Models/Operations/ClusterStatus.md:
+    last_write_checksum: sha1:95cc33d72a3f0933de54867a246fec8530ba2b90
   docs/Models/Operations/CodeAbuse.md:
     last_write_checksum: sha1:abf2034f015f9a6f1242adcfd04cb18bae84cf90
   docs/Models/Operations/Comparator.md:
@@ -273,6 +329,14 @@ trackedFiles:
     last_write_checksum: sha1:0ca1a670b74800679cc1e5891dea64eacc3d061d
   docs/Models/Operations/CreateProjectResponse.md:
     last_write_checksum: sha1:f793eed17b1de7a69acb1c7c1da5c97a5434784e
+  docs/Models/Operations/CreateRuleAction.md:
+    last_write_checksum: sha1:2ebc78cb68cab44dbdd978491041a5bb82da967a
+  docs/Models/Operations/CreateRuleRequest.md:
+    last_write_checksum: sha1:08bffb0c05c573c10d4d6c2b00adf73ada403251
+  docs/Models/Operations/CreateRuleRequestBody.md:
+    last_write_checksum: sha1:7252924e3607870a2ebb0e984931fad84b7b321a
+  docs/Models/Operations/CreateRuleResponse.md:
+    last_write_checksum: sha1:9dee264ba51208a63cb9144a4e94e76119234929
   docs/Models/Operations/CreateWebhookEventTypeRequest.md:
     last_write_checksum: sha1:6a6ff911ce60389c145d141c7abe337868ebd02d
   docs/Models/Operations/CreateWebhookEventTypeResponse.md:
@@ -335,6 +399,12 @@ trackedFiles:
     last_write_checksum: sha1:cc19c9130814626e45f443e81f1da5bc477af640
   docs/Models/Operations/DeleteProjectResponseBody.md:
     last_write_checksum: sha1:0438264cd7fd578d0d7aea8b2b57725304a94be8
+  docs/Models/Operations/DeleteRuleRequest.md:
+    last_write_checksum: sha1:3cd5256a103fe9cf9cba621ee28470d8e0538a95
+  docs/Models/Operations/DeleteRuleResponse.md:
+    last_write_checksum: sha1:88078fd50234d33c105ff10a6f2b66cd6f6cb499
+  docs/Models/Operations/DeleteRuleResponseBody.md:
+    last_write_checksum: sha1:dade435e96c4feabe4b6d202b636ac66352a9dfa
   docs/Models/Operations/DeleteWebhookRequest.md:
     last_write_checksum: sha1:72cd36ea03d32b98dbc4b52d4e1f789e79ba874c
   docs/Models/Operations/DeleteWebhookResponse.md:
@@ -371,6 +441,8 @@ trackedFiles:
     last_write_checksum: sha1:ed32c592ad650a6a11117d020fb4700ba629b4fb
   docs/Models/Operations/Evaluation.md:
     last_write_checksum: sha1:4b66033c588178d83a3b3672c9943fe022b512e4
+  docs/Models/Operations/EvaluationMode.md:
+    last_write_checksum: sha1:ba98af9cd6b854614396caa06883fe0344087975
   docs/Models/Operations/ExecuteActionRequest.md:
     last_write_checksum: sha1:ba51c15455a750d4153362120759a57f3399cfe7
   docs/Models/Operations/ExecuteActionRequestBody.md:
@@ -430,7 +502,9 @@ trackedFiles:
   docs/Models/Operations/GetAnalyticsAutomationResponse.md:
     last_write_checksum: sha1:bedbf0fca1e930f52bb20116be28b6e3cab6771a
   docs/Models/Operations/GetAnalyticsAutomationResponseBody.md:
-    last_write_checksum: sha1:474e346f151300dd33f1f6ce7f00bbc3362cc3b8
+    last_write_checksum: sha1:e53a3cabd7a3132ca13ffacba39167d979a8092b
+  docs/Models/Operations/GetAnalyticsAutomationRule.md:
+    last_write_checksum: sha1:4e468a3370f22cedddbe455e3bc6c972a9a5bf43
   docs/Models/Operations/GetAnalyticsChannelsQueryParamRange.md:
     last_write_checksum: sha1:5818572d44bf778e13a7612146b7e0cc47fb632c
   docs/Models/Operations/GetAnalyticsChannelsRangeResponse.md:
@@ -477,10 +551,28 @@ trackedFiles:
     last_write_checksum: sha1:78592e436628c6d192e85b614b3c3caeb2e8d5aa
   docs/Models/Operations/GetAuthorResponse.md:
     last_write_checksum: sha1:01855737e8ae45cba45c02cbbcbf5227a1daf3c3
+  docs/Models/Operations/GetChannelGuidelinesRequest.md:
+    last_write_checksum: sha1:4da99063b47533be5acf1b6704aecd12d2dc41be
+  docs/Models/Operations/GetChannelGuidelinesResponse.md:
+    last_write_checksum: sha1:d8adc9d98b0b0ba285ce9ab7eadd8ad902c13561
+  docs/Models/Operations/GetChannelGuidelinesResponseBody.md:
+    last_write_checksum: sha1:4a152fbdf694648a89ff081ae52b0d56981f2eba
+  docs/Models/Operations/GetChannelPoliciesRequest.md:
+    last_write_checksum: sha1:2e3cc01ead5b52e4990a69de3cd93bb720f7ef05
+  docs/Models/Operations/GetChannelPoliciesResponse.md:
+    last_write_checksum: sha1:e22946ff03c0693a7a926781f6f30dce5c548eba
+  docs/Models/Operations/GetChannelPoliciesResponseBody.md:
+    last_write_checksum: sha1:01a6581228e591a76aa17a38681bc17d7d01b80a
   docs/Models/Operations/GetChannelRequest.md:
     last_write_checksum: sha1:56037d9c375992f92ada8119e730d628ecd0759b
   docs/Models/Operations/GetChannelResponse.md:
     last_write_checksum: sha1:277de0974b9b6e67fb5118e189968181ae17b27e
+  docs/Models/Operations/GetChannelWordlistsRequest.md:
+    last_write_checksum: sha1:0e2f542bfb548584d05ab37d8f0f1cd5508a81e7
+  docs/Models/Operations/GetChannelWordlistsResponse.md:
+    last_write_checksum: sha1:d89e37ce40897edf964ec3163d2927ca50254be9
+  docs/Models/Operations/GetChannelWordlistsResponseBody.md:
+    last_write_checksum: sha1:09a2b074c1c04a31f6acd866ece9b8090774afc7
   docs/Models/Operations/GetProjectRequest.md:
     last_write_checksum: sha1:3f85f0e44a7b08eb93af406b36cff40e922390c6
   docs/Models/Operations/GetProjectResponse.md:
@@ -497,6 +589,16 @@ trackedFiles:
     last_write_checksum: sha1:590857365e4b87ccd7e77b96d6c1bcc950db6438
   docs/Models/Operations/GetQueueStatsResponseBody.md:
     last_write_checksum: sha1:ee7294cea0246f274be8b9b5761cb40de0950523
+  docs/Models/Operations/GetRuleFieldsRequest.md:
+    last_write_checksum: sha1:a0c482144c02a7f4d9af502b6f088f31fbeaa8b2
+  docs/Models/Operations/GetRuleFieldsResponse.md:
+    last_write_checksum: sha1:834db5dbde94503078be96b0c7e87f71c294820b
+  docs/Models/Operations/GetRuleFieldsResponseBody.md:
+    last_write_checksum: sha1:a125b2b4a756af09a2f236a06b95dae245c7edfb
+  docs/Models/Operations/GetRuleRequest.md:
+    last_write_checksum: sha1:20cbb5f601c073ed245a7bd8560d479e74036b00
+  docs/Models/Operations/GetRuleResponse.md:
+    last_write_checksum: sha1:f170fdb13507f9767c9558be90d519fc329558d3
   docs/Models/Operations/GetWebhookEventType.md:
     last_write_checksum: sha1:8286461c90474a38d54a1620466f3c5eabb1995f
   docs/Models/Operations/GetWebhookPayloadVersion.md:
@@ -527,8 +629,6 @@ trackedFiles:
     last_write_checksum: sha1:12ca70cef268e1f12a7385bd4fb29ddc8b75de86
   docs/Models/Operations/GlobalFlaggingMode.md:
     last_write_checksum: sha1:9f4a4fad0eae9e3ff2dbf844a96cf645f3e1dd8b
-  docs/Models/Operations/Guideline.md:
-    last_write_checksum: sha1:1c8490e01849226fe7936cdf7bfbd5ae29ab6e73
   docs/Models/Operations/Hate.md:
     last_write_checksum: sha1:fc513a28d619f2dcea09a8fee6062d040da76447
   docs/Models/Operations/IllegalTrade.md:
@@ -601,6 +701,12 @@ trackedFiles:
     last_write_checksum: sha1:d7adabb29b718f51126582d0693e1c68afb97592
   docs/Models/Operations/ListQueuesResponseBody.md:
     last_write_checksum: sha1:9641f9d7da96f7caa0f4261114b99b691237eb39
+  docs/Models/Operations/ListRulesRequest.md:
+    last_write_checksum: sha1:3d0377df2e677edc2b2940a2ca1d12f8143d6fbb
+  docs/Models/Operations/ListRulesResponse.md:
+    last_write_checksum: sha1:e1540cb9a83aee082b2eda0711fbe940e21d5ae9
+  docs/Models/Operations/ListRulesResponseBody.md:
+    last_write_checksum: sha1:fc6b89a02478ca5fc10417a4c402215f16f9f128
   docs/Models/Operations/ListWebhooksData.md:
     last_write_checksum: sha1:38ccc106459f0d87d574b06b6b032279de307181
   docs/Models/Operations/ListWebhooksEventType.md:
@@ -645,8 +751,8 @@ trackedFiles:
     last_write_checksum: sha1:6a5cd9fc4b24c3ad3691003bbecd4fdff1eb4640
   docs/Models/Operations/PersonalStoryInsight.md:
     last_write_checksum: sha1:5fa0cd0629a259da38fd1f7208cb2042586efd23
-  docs/Models/Operations/PolicyRequest.md:
-    last_write_checksum: sha1:0147baf73bb1c465c9ab15191be013d0869948ac
+  docs/Models/Operations/PolicyId.md:
+    last_write_checksum: sha1:08912bb8a6d5b35bf60e78c4544d3c9feb6532f7
   docs/Models/Operations/Political.md:
     last_write_checksum: sha1:0b61a6002187619cba151230d9abe575293f0fe8
   docs/Models/Operations/PreviousPeriod.md:
@@ -658,7 +764,7 @@ trackedFiles:
   docs/Models/Operations/ReasonCode.md:
     last_write_checksum: sha1:c36eee5a2f16fa55cc683307415a8b9c19d7b2dd
   docs/Models/Operations/ReasonCodeEnum.md:
-    last_write_checksum: sha1:18ad353107b85619d4bb580085e74b7e259b016e
+    last_write_checksum: sha1:342fbac88f4a25a30a309f74abccc90f28ae5e19
   docs/Models/Operations/Recommendation.md:
     last_write_checksum: sha1:e993b79a726e21528eadaf98d7fc54a36312fb83
   docs/Models/Operations/RejectContentRequest.md:
@@ -695,8 +801,10 @@ trackedFiles:
     last_write_checksum: sha1:bd2d45e1df3eeb9c4be98781dcc625d41892a777
   docs/Models/Operations/ReviewStats.md:
     last_write_checksum: sha1:75cf2e4f65b1c615f59d0f393a6aa4b09be9cf80
-  docs/Models/Operations/Rule.md:
-    last_write_checksum: sha1:3de5bdf1fed649feb519cf492b18b037e81ea796
+  docs/Models/Operations/RuleDefaultAction.md:
+    last_write_checksum: sha1:9cbadceab6269ab81211af6703ad8faa561d4d70
+  docs/Models/Operations/RuleEvaluationMode.md:
+    last_write_checksum: sha1:56e124636cf2d1e79d0df1b875580be659a35b97
   docs/Models/Operations/Scores.md:
     last_write_checksum: sha1:c83b10da5cf13a45af72e7fbd45ce5b1a17bb482
   docs/Models/Operations/SelfHarm.md:
@@ -711,12 +819,28 @@ trackedFiles:
     last_write_checksum: sha1:9c5c3772dcee952ebe174a2c57b1524026db0d83
   docs/Models/Operations/SexualSolicitation.md:
     last_write_checksum: sha1:18160c2d52f6fe2fca69059d2776524edc50a56e
+  docs/Models/Operations/Signal.md:
+    last_write_checksum: sha1:52bde549fa0563e1a164ee23a34f34d8172f3ef9
   docs/Models/Operations/SignalsRequest.md:
     last_write_checksum: sha1:c0e6ff6c160c2431d23bbc15f6ea991f576d7cd4
   docs/Models/Operations/SignalsResponse.md:
     last_write_checksum: sha1:ab81434597d9401b483d689acf9cc993b1fd8473
+  docs/Models/Operations/SimulateRulesAction.md:
+    last_write_checksum: sha1:2cd94bd29f35de0acedcdb37d6ea7dec691560c8
+  docs/Models/Operations/SimulateRulesRequest.md:
+    last_write_checksum: sha1:b170b7971c0e6cec48e04ff704f3d26377629c62
+  docs/Models/Operations/SimulateRulesRequestBody.md:
+    last_write_checksum: sha1:c5ded4dc27706e538978a5cdae7ecb110083140e
+  docs/Models/Operations/SimulateRulesResponse.md:
+    last_write_checksum: sha1:bf79b4c32e0c2a382346983f37680a7b0b9aa8b0
+  docs/Models/Operations/SimulateRulesResponseBody.md:
+    last_write_checksum: sha1:e595d6474830decbb624b66a01fc5e923e47914b
+  docs/Models/Operations/SimulateRulesRule.md:
+    last_write_checksum: sha1:563389a038484c9425899a5be5f4f08673d8ebfd
+  docs/Models/Operations/Simulated.md:
+    last_write_checksum: sha1:417702f2ae35ee87ec5c169ddb05ce2ab87f2d1c
   docs/Models/Operations/Sort.md:
-    last_write_checksum: sha1:4933f2964f135a5d6b74596b625ff254d35a123b
+    last_write_checksum: sha1:f38e9c8cbbbd61470a5fc037960d81aa043be448
   docs/Models/Operations/SortBy.md:
     last_write_checksum: sha1:64e38bedd26e4d3fca155a257e6536945f56a453
   docs/Models/Operations/SortDirection.md:
@@ -727,16 +851,20 @@ trackedFiles:
     last_write_checksum: sha1:6e7851776faefff4aa06f857356f1fa018b38023
   docs/Models/Operations/SubmitContentAuthor.md:
     last_write_checksum: sha1:2a942587382c5b3909523ba51fafe07cee923be3
+  docs/Models/Operations/SubmitContentGuideline.md:
+    last_write_checksum: sha1:9146ff8d78346dac89280664366e9e7f4d362929
+  docs/Models/Operations/SubmitContentPolicyRequest.md:
+    last_write_checksum: sha1:23e764a9753e944532b4da9cade87b6cc86c042c
   docs/Models/Operations/SubmitContentPolicyResponse.md:
     last_write_checksum: sha1:a1a45d2d1e21e2de9c1248b228604f0405194a01
   docs/Models/Operations/SubmitContentRequest.md:
     last_write_checksum: sha1:25fa800fa8548999a79453bdd03304d0c4688a24
   docs/Models/Operations/SubmitContentRequestBody.md:
-    last_write_checksum: sha1:f0d6bf9cec35a001cd2dffa967bf58d104f8e643
+    last_write_checksum: sha1:a055d6e46c660e818f9b9aef29cf09bbdf897cf3
   docs/Models/Operations/SubmitContentResponse.md:
     last_write_checksum: sha1:e9c17f5657f3d9e6ef368d40240b85c53df4dff3
   docs/Models/Operations/SubmitContentResponseBody.md:
-    last_write_checksum: sha1:99be7bdfc311d24844239d461b3cae9eacb91c2c
+    last_write_checksum: sha1:3b80a3d726772155c9a1ebaaf29a0947f3f48c14
   docs/Models/Operations/SuspendAuthorRequest.md:
     last_write_checksum: sha1:fdf516d9d6e5d12af517e8c464c10d8aa2f3250b
   docs/Models/Operations/SuspendAuthorRequestBody.md:
@@ -751,6 +879,8 @@ trackedFiles:
     last_write_checksum: sha1:3cc2625c68ffa4d052c44c2f1d1bdd81d57b1a52
   docs/Models/Operations/Threat.md:
     last_write_checksum: sha1:48e0e8dbf03fab455c137a9bc2c190db3cd722a8
+  docs/Models/Operations/TimeRange.md:
+    last_write_checksum: sha1:9dc9e520923cce00a903e0c5acb5fe9d390a88ef
   docs/Models/Operations/Tobacco.md:
     last_write_checksum: sha1:5024622aa1ab377f4b6661faf141f44745a1151e
   docs/Models/Operations/TopReviewer.md:
@@ -823,18 +953,56 @@ trackedFiles:
     last_write_checksum: sha1:5a0c1855bf6c4667e31ca52a61d439adbd9ded9e
   docs/Models/Operations/UpdateChannelContentType.md:
     last_write_checksum: sha1:66786064eaca141ff9d45d72e0e79624bac7997a
+  docs/Models/Operations/UpdateChannelGuidelinesGuideline.md:
+    last_write_checksum: sha1:3afdcaa640c4fb3258f690c6dbcd5d83d8f03318
+  docs/Models/Operations/UpdateChannelGuidelinesRequest.md:
+    last_write_checksum: sha1:5b98d87c316caec85b2b588c9f94b1904db75ef0
+  docs/Models/Operations/UpdateChannelGuidelinesRequestBody.md:
+    last_write_checksum: sha1:3aa4836035f4c47dac7814933e72e7dbc3b6a7bc
+  docs/Models/Operations/UpdateChannelGuidelinesResponse.md:
+    last_write_checksum: sha1:6330160c0f0fa4e7762dfbd4caa654aaf4d7915c
+  docs/Models/Operations/UpdateChannelGuidelinesResponseBody.md:
+    last_write_checksum: sha1:5cd4ee6eb2c68d38e5752595f11a8d9b6036e8eb
+  docs/Models/Operations/UpdateChannelPoliciesPolicy.md:
+    last_write_checksum: sha1:2f41c87ca75f4c67ecb7d0fbd98bc1c68e316cf0
+  docs/Models/Operations/UpdateChannelPoliciesRequest.md:
+    last_write_checksum: sha1:1a232c66883c02393122844d6c9e257ab99c2817
+  docs/Models/Operations/UpdateChannelPoliciesRequestBody.md:
+    last_write_checksum: sha1:3f550e1c4c7b41e01fa174b1f9cf7a5cd4d362a0
+  docs/Models/Operations/UpdateChannelPoliciesResponse.md:
+    last_write_checksum: sha1:c1a7f5755d04a2338ec183265b6b5d6152847609
+  docs/Models/Operations/UpdateChannelPoliciesResponseBody.md:
+    last_write_checksum: sha1:352c4a1d50609741d2c901c7e3d7eceb4ce76082
   docs/Models/Operations/UpdateChannelRequest.md:
     last_write_checksum: sha1:4ffd9660b4bfff0c7fec08338655f59cfe72d63c
   docs/Models/Operations/UpdateChannelRequestBody.md:
-    last_write_checksum: sha1:f58513f3e7390890a50da27d454bc107c1c49adc
+    last_write_checksum: sha1:c48fbb9654645d7edbc3af255084bfbd3556a46c
   docs/Models/Operations/UpdateChannelResponse.md:
     last_write_checksum: sha1:4613c35cf5d50726beb28f4063bf527b9b361a0d
+  docs/Models/Operations/UpdateChannelWordlistsRequest.md:
+    last_write_checksum: sha1:ca31a42f070c64ec9391338cc997bcbacc186b67
+  docs/Models/Operations/UpdateChannelWordlistsRequestBody.md:
+    last_write_checksum: sha1:2b62dadeacb538235a3d045629059b2e161a213e
+  docs/Models/Operations/UpdateChannelWordlistsResponse.md:
+    last_write_checksum: sha1:57efbcf7dd7ce83e85ff4864a6885157efd20175
+  docs/Models/Operations/UpdateChannelWordlistsResponseBody.md:
+    last_write_checksum: sha1:641c719e00ac79e47dcd84db48cfbcf7107dedc2
+  docs/Models/Operations/UpdateChannelWordlistsType.md:
+    last_write_checksum: sha1:65b5c7901e8d58ece219f1db4e98433fe62b932d
   docs/Models/Operations/UpdateProjectRequest.md:
     last_write_checksum: sha1:27955c624636e3cc55444a3d1dd1af39b0298c90
   docs/Models/Operations/UpdateProjectRequestBody.md:
     last_write_checksum: sha1:01654dffad7585c8e3414fba3e975ea981cc3cf7
   docs/Models/Operations/UpdateProjectResponse.md:
     last_write_checksum: sha1:cb291cdc5443201892a417d32ae65f35f00ff1cf
+  docs/Models/Operations/UpdateRuleAction.md:
+    last_write_checksum: sha1:9a8189b60015f1bc298f676286eb1866499a0035
+  docs/Models/Operations/UpdateRuleRequest.md:
+    last_write_checksum: sha1:732da02a1b31593ca5d723fefb158809c9a610f2
+  docs/Models/Operations/UpdateRuleRequestBody.md:
+    last_write_checksum: sha1:fbf2f11a77169e225ade755c3b7b62d35f69152f
+  docs/Models/Operations/UpdateRuleResponse.md:
+    last_write_checksum: sha1:89b92aadfff354855af759146d1662ebc7b2413d
   docs/Models/Operations/UpdateWebhookEventTypeRequest.md:
     last_write_checksum: sha1:d50027883c96fc7ac8d0ac7a20efeb778f095216
   docs/Models/Operations/UpdateWebhookEventTypeResponse.md:
@@ -857,6 +1025,12 @@ trackedFiles:
     last_write_checksum: sha1:9103fbf7258ff2ce306c9f59f51ae53ce9fdbaf4
   docs/Models/Operations/UpdateWordlistResponseBody.md:
     last_write_checksum: sha1:5b8c379a29a53c04e4d45f8c5d8cf65ec3a76f35
+  docs/Models/Operations/UpgradeChannelPolicyRequest.md:
+    last_write_checksum: sha1:800334af96e4d7f68dfc3a5131b9c8de6511fd44
+  docs/Models/Operations/UpgradeChannelPolicyResponse.md:
+    last_write_checksum: sha1:b2049dd7a2e7a8b4c94b90c4b4370575af7ffcb9
+  docs/Models/Operations/UpgradeChannelPolicyResponseBody.md:
+    last_write_checksum: sha1:4125cbd2feffbfc947d04e7721674e19daf0caf1
   docs/Models/Operations/Value.md:
     last_write_checksum: sha1:dab64f291ceaeaf93c200c535d29abe45c67767c
   docs/Models/Operations/Verdict.md:
@@ -871,10 +1045,12 @@ trackedFiles:
     last_write_checksum: sha1:0f42860c8634eeef4fdcb05b43b106df366547bc
   docs/Models/Operations/Weapons.md:
     last_write_checksum: sha1:b7fb9abc8a6e92b1a60e80bbe29e402502e3c85e
+  docs/Models/Operations/Wordlist.md:
+    last_write_checksum: sha1:2aa7e7ff10a9b7d4471cb568850b9ba0d10c9a3d
   docs/sdks/account/README.md:
     last_write_checksum: sha1:edc81d8fb02e7e2f907d5ac8563ad2961cf0d4df
   docs/sdks/actions/README.md:
-    last_write_checksum: sha1:e507621a42936c296ae03eac2ee068106ba47909
+    last_write_checksum: sha1:d72df4833b739ecdfa036962266dc9215f4b7dfd
   docs/sdks/analytics/README.md:
     last_write_checksum: sha1:47430172462b2cc2a9ca4f0f3487d5137f60e0ab
   docs/sdks/apikeys/README.md:
@@ -884,21 +1060,29 @@ trackedFiles:
   docs/sdks/channels/README.md:
     last_write_checksum: sha1:784bad3ada3395f36a632bf3a16f7cd944cb9c5e
   docs/sdks/content/README.md:
-    last_write_checksum: sha1:64ddd93e4d2dca3fb7f7df27c04eb1ee82a4d680
+    last_write_checksum: sha1:d4b359b0315bc1664c5147eaaa7d96c2c07b4676
   docs/sdks/feedback/README.md:
     last_write_checksum: sha1:c94088099f0c490ede88e5a6e31de669fe2a2cd5
+  docs/sdks/guidelines/README.md:
+    last_write_checksum: sha1:d149426696ecce0b167a1f1891eb0c3109f08130
   docs/sdks/items/README.md:
     last_write_checksum: sha1:a7425571d838d47f8714c12e76668241b38752d0
+  docs/sdks/policies/README.md:
+    last_write_checksum: sha1:33dcc79ce739bdc86930ea7ea78039b2759c0435
   docs/sdks/projects/README.md:
     last_write_checksum: sha1:867175adea7355b0fa2e9a014b6a62272d188d83
   docs/sdks/queue/README.md:
     last_write_checksum: sha1:861b5b5f750f12e300bb740f671d24b6776b1651
+  docs/sdks/rules/README.md:
+    last_write_checksum: sha1:f6f251fc3ba5ba036401bf1deb8ccf86f4f66ab9
   docs/sdks/webhooks/README.md:
     last_write_checksum: sha1:d4e93656473a51ecd24ff3180275599dfdb08e65
   docs/sdks/webhooksecret/README.md:
     last_write_checksum: sha1:1b4551ad8328b2553709e01007eb1f1f2656f9fe
   docs/sdks/wordlist/README.md:
     last_write_checksum: sha1:d1eb4ed27eaced9b9b1d43160bc5588c6b66e06f
+  docs/sdks/wordlists/README.md:
+    last_write_checksum: sha1:139420685bff029734b769c5f7bed0b9f896b3a5
   docs/sdks/words/README.md:
     last_write_checksum: sha1:3b7fb592b91e8792b8140f9a74b22f68068982ff
   phpstan.neon:
@@ -912,7 +1096,7 @@ trackedFiles:
   src/Account.php:
     last_write_checksum: sha1:26391ec4892280e1d53af5902ee40e9972024151
   src/Actions.php:
-    last_write_checksum: sha1:09b60a8e5784ab74e6fd02d13a167d41bad6df4f
+    last_write_checksum: sha1:a8627b6dc24757c3d7121042647cff184c8166ec
   src/Analytics.php:
     last_write_checksum: sha1:ee29552223bc73767994879c3b1ecfc041c9abd3
   src/ApiKeys.php:
@@ -920,11 +1104,13 @@ trackedFiles:
   src/Authors.php:
     last_write_checksum: sha1:851fe69b47dd3c2c577a11fbf441137e95cced0d
   src/Channels.php:
-    last_write_checksum: sha1:e21a72abd3bcc3c758a5b6be405a9c9ae913e2f6
+    last_write_checksum: sha1:decb8a9d02aa6f174ff3c3b30c2e047030555ee7
   src/Content.php:
-    last_write_checksum: sha1:0af180b999501ccaf0bd250ea6c63531a8859f2a
+    last_write_checksum: sha1:1374011165519449ac78e69ca9836bec861b0392
   src/Feedback.php:
     last_write_checksum: sha1:9bcf1711ab2b98d185316c243fea74a34e33d949
+  src/Guidelines.php:
+    last_write_checksum: sha1:446a9da9e11ebbf42c8a989cbb32602c155c0816
   src/Hooks/AfterErrorContext.php:
     last_write_checksum: sha1:b345a66e5dcb5c691b2bf573efe1e00f3351d19c
   src/Hooks/AfterErrorHook.php:
@@ -960,11 +1146,23 @@ trackedFiles:
   src/Models/Components/AuthenticationErrorCode.php:
     last_write_checksum: sha1:903736b77081716fb731d0d241fd98149b46eee9
   src/Models/Components/BadRequestErrorCode.php:
-    last_write_checksum: sha1:de17722e221f05d0729c22f41a91580fdcec89ca
+    last_write_checksum: sha1:85282e2c4fb81fea18f1f10174df0521b9f0712a
   src/Models/Components/Block.php:
     last_write_checksum: sha1:918ae12854bff879ffb2c47d83ffbb3f2538241b
   src/Models/Components/Channel.php:
-    last_write_checksum: sha1:1209d993e25ae1978187a3009a3342b09882fce7
+    last_write_checksum: sha1:bad70754aad716ad7565df380d029ef51fe8b487
+  src/Models/Components/ChannelGuideline.php:
+    last_write_checksum: sha1:8ca79c89e86c8cb1748084aaa0bc95b4ad83e687
+  src/Models/Components/ChannelPolicy.php:
+    last_write_checksum: sha1:c2fc552c59cda8455f4a25f0f5d66676c5ab52b9
+  src/Models/Components/ChannelPolicyType.php:
+    last_write_checksum: sha1:6e202ee64398fde42496a83a96ba34eaf615f44b
+  src/Models/Components/ChannelWordlist.php:
+    last_write_checksum: sha1:a7adca1ea072c7d666a89837410c38eff8159070
+  src/Models/Components/ChannelWordlistType.php:
+    last_write_checksum: sha1:f4b476e56b86dae75153f47e8f2f164e13725a36
+  src/Models/Components/Condition.php:
+    last_write_checksum: sha1:3ce96a945874340c5f439a45fdc153a328cc278c
   src/Models/Components/ConflictErrorCode.php:
     last_write_checksum: sha1:de081936d8371ef0549358b531e2c7fdc2a3c9b1
   src/Models/Components/ContentType.php:
@@ -973,6 +1171,8 @@ trackedFiles:
     last_write_checksum: sha1:2f2987b62420c99a75732acab361535a646dc333
   src/Models/Components/FlaggingMode.php:
     last_write_checksum: sha1:6ecaf0420aa64bfcf5d7b3efed8b59463a172dbf
+  src/Models/Components/Format.php:
+    last_write_checksum: sha1:a17e76000e59d00d07ef03835f3ebeb718aebdae
   src/Models/Components/InternalServerErrorCode.php:
     last_write_checksum: sha1:c36e98c51be081cb848c35be081b92c45323c4af
   src/Models/Components/Label.php:
@@ -982,11 +1182,11 @@ trackedFiles:
   src/Models/Components/Metrics.php:
     last_write_checksum: sha1:74934775960bca9de6dbfde9602044ff605a155e
   src/Models/Components/NotFoundErrorCode.php:
-    last_write_checksum: sha1:74e3b650213b9d2b852d44c0e1fbeb8f8f452247
+    last_write_checksum: sha1:14375703acce583fee6a74ac1a7554a4b35447bb
   src/Models/Components/Pagination.php:
     last_write_checksum: sha1:7ba60cd247dab634581430e335d141743772e8ee
   src/Models/Components/PermissionDeniedErrorCode.php:
-    last_write_checksum: sha1:709ebf053fdacbbc87ea46cb9d3f5fb9746c2a99
+    last_write_checksum: sha1:c10454920f84f6c0964c941474db4b7f8557ba3e
   src/Models/Components/Project.php:
     last_write_checksum: sha1:4c8ff4f14ee36ea43736c54d4c5d55f9ae72d01e
   src/Models/Components/ProjectApiKey.php:
@@ -1037,6 +1237,26 @@ trackedFiles:
     last_write_checksum: sha1:844cbcc3afeff81426880edb1445ac4fdbf08613
   src/Models/Components/RiskEvaluation.php:
     last_write_checksum: sha1:49a38c3eb6ea96e34f353860d97703e6ae0da584
+  src/Models/Components/Rule.php:
+    last_write_checksum: sha1:841cd94fe41c974eaee88250d1008cb4d97a2f03
+  src/Models/Components/RuleAction.php:
+    last_write_checksum: sha1:82ab74e7e2d80b5f2abfce3e0a75d852b02cb7f9
+  src/Models/Components/RuleCondition.php:
+    last_write_checksum: sha1:f1f3e166b03333a6d374a09344def4cd797b0ef2
+  src/Models/Components/RuleConditionOperator.php:
+    last_write_checksum: sha1:ecd44ac944e6188a803daa78d0e1af6946d42c87
+  src/Models/Components/RuleDefaultAction.php:
+    last_write_checksum: sha1:e4c05a455725eacf30d411fa9c6c8e93c758605b
+  src/Models/Components/RuleEvaluationMode.php:
+    last_write_checksum: sha1:c7512c4a032e1f7c469b36c72d49808060332aee
+  src/Models/Components/RuleField.php:
+    last_write_checksum: sha1:b3624ed41f8d265644af5a6fe9c9b6f8a32ac91c
+  src/Models/Components/RuleFieldOperator.php:
+    last_write_checksum: sha1:b44baa60088b228d8a19ed130a58824a9832988e
+  src/Models/Components/RuleFieldType.php:
+    last_write_checksum: sha1:441031b13526f7cf771d51f5c54c3090c0332c64
+  src/Models/Components/RuleOperator.php:
+    last_write_checksum: sha1:0e02cf391774bd49abafee3834c16343cd638e89
   src/Models/Components/Security.php:
     last_write_checksum: sha1:259f5fd4b048adbf06d0d4ca022f632ddb5dfc16
   src/Models/Components/TranscriptionQuality.php:
@@ -1050,7 +1270,7 @@ trackedFiles:
   src/Models/Errors/AuthenticationErrorThrowable.php:
     last_write_checksum: sha1:bacbc1ed3f9c68f87ba17890ec68903fb586ad38
   src/Models/Errors/BadRequestError.php:
-    last_write_checksum: sha1:ad938e9ec75c959c1d4c33d9696dde470166dbea
+    last_write_checksum: sha1:7bc579734a9145ec21ea125c9f30e4792e659aa2
   src/Models/Errors/BadRequestErrorThrowable.php:
     last_write_checksum: sha1:e61d38061c476360d7d4816f2dfbc45d2f3c6758
   src/Models/Errors/ConflictError.php:
@@ -1062,21 +1282,21 @@ trackedFiles:
   src/Models/Errors/InternalServerErrorThrowable.php:
     last_write_checksum: sha1:2ef03a0dbbd8bfb8a2d4b534ef63adee8c3e88d2
   src/Models/Errors/NotFoundError.php:
-    last_write_checksum: sha1:6c38efdb30647613cbb004f7752d49a2129d61bd
+    last_write_checksum: sha1:831c2376b1b043e244fe4a539a6775e097f14e8f
   src/Models/Errors/NotFoundErrorThrowable.php:
     last_write_checksum: sha1:b774c27ab506ce7cc11f8657988a21cfa26e13ad
   src/Models/Errors/PermissionDeniedError.php:
-    last_write_checksum: sha1:9dd2f8b661329c689bcbeb544b01e39b58f6d9f7
+    last_write_checksum: sha1:ecff190bd9e02b2dda2e332d34da9e588088ff9f
   src/Models/Errors/PermissionDeniedErrorThrowable.php:
     last_write_checksum: sha1:eefce68fd94be0cccef6a518d74031b648980cdc
   src/Models/Errors/RateLimitError.php:
     last_write_checksum: sha1:3241d3a296b601b5766c0c2378fa7b35e820b544
   src/Models/Errors/RateLimitErrorThrowable.php:
     last_write_checksum: sha1:93aaaa67e9cc3c4ba33bf8bb8ef9663ae9c2b5b6
-  src/Models/Operations/ActionRequest.php:
-    last_write_checksum: sha1:8312d9ffd54e9dc741d50147872a1b4765bf2454
   src/Models/Operations/ActionResponse.php:
     last_write_checksum: sha1:4f8fe0650988abde33dc8c001817543231cf1942
+  src/Models/Operations/Actual.php:
+    last_write_checksum: sha1:fbb10a78d4034cd35a0cbd92d51fda9bd3d67677
   src/Models/Operations/AddWordlistWordsRequest.php:
     last_write_checksum: sha1:83b431ff6f2e69d90a3d6ca523e1a1dd06491a37
   src/Models/Operations/AddWordlistWordsRequestBody.php:
@@ -1117,8 +1337,16 @@ trackedFiles:
     last_write_checksum: sha1:b2de1184a8c7cb13770a60da530e3743537ce30d
   src/Models/Operations/BrandImpersonation.php:
     last_write_checksum: sha1:250e4cb1e589d9cff3b6df3e2bc25f25bda7308b
+  src/Models/Operations/BrandStatus.php:
+    last_write_checksum: sha1:c4e49fbea482ea3e1a542ea948e338503d02e8ac
   src/Models/Operations/Bucket.php:
     last_write_checksum: sha1:825bf862612fba17b135dcbd2714972efbdc861b
+  src/Models/Operations/CampaignRequest.php:
+    last_write_checksum: sha1:943c0f4a4f792d257451059b5709a896891e33ce
+  src/Models/Operations/CampaignResponse.php:
+    last_write_checksum: sha1:0fa398a67f0e155936a7d10b91efe6efc7a6f383
+  src/Models/Operations/CampaignStatus.php:
+    last_write_checksum: sha1:ceceb27529d73c380ac1e3d588b2e88475f4fdc2
   src/Models/Operations/Cannabis.php:
     last_write_checksum: sha1:7f9e084cd732b9e4b55ecb053c652f2d043d0d90
   src/Models/Operations/Casebook.php:
@@ -1130,7 +1358,13 @@ trackedFiles:
   src/Models/Operations/ClassifierOutput.php:
     last_write_checksum: sha1:40fb4cb86b826303cf5e2141b69cc41e41293314
   src/Models/Operations/ClientAction.php:
-    last_write_checksum: sha1:77b17fccf1b278bd35aaec872b9b2d71e059ecf5
+    last_write_checksum: sha1:b61a5b94277ed2136151b6378b136dfc6967f792
+  src/Models/Operations/ClientActionAction.php:
+    last_write_checksum: sha1:c27b04ebdca34ace4c9904ab0270088c199ce42a
+  src/Models/Operations/Cluster.php:
+    last_write_checksum: sha1:e1f33b81726a465ab011cdf318039dedaba04844
+  src/Models/Operations/ClusterStatus.php:
+    last_write_checksum: sha1:3cec5b4d4ae1410457e7035381c922e5aae233c6
   src/Models/Operations/CodeAbuse.php:
     last_write_checksum: sha1:7e440212558e17d43573b070066ae5bacaac4cee
   src/Models/Operations/Comparator.php:
@@ -1199,6 +1433,14 @@ trackedFiles:
     last_write_checksum: sha1:0030064ee218a8e52d9c66c4054355045f749cad
   src/Models/Operations/CreateProjectResponse.php:
     last_write_checksum: sha1:6c9e408b7c58bc7389d7503caf33111ca86fc4b1
+  src/Models/Operations/CreateRuleAction.php:
+    last_write_checksum: sha1:9839d134228db1f7782bb1e56353f4e9f5ecc23c
+  src/Models/Operations/CreateRuleRequest.php:
+    last_write_checksum: sha1:1d421fe6f4ff5e2bd66f694d24c4bfe852a58821
+  src/Models/Operations/CreateRuleRequestBody.php:
+    last_write_checksum: sha1:9f48a38cbf0eb3594fae08e94dd10d06765ae7d3
+  src/Models/Operations/CreateRuleResponse.php:
+    last_write_checksum: sha1:e5930d1877a34a9539f6065bc9e26d7ce38d73be
   src/Models/Operations/CreateWebhookEventTypeRequest.php:
     last_write_checksum: sha1:b0def24018c15affa014075eb4eae1fde7c14858
   src/Models/Operations/CreateWebhookEventTypeResponse.php:
@@ -1261,6 +1503,12 @@ trackedFiles:
     last_write_checksum: sha1:bb838988186fb0be078e0c32f4e66ad1cdba1af9
   src/Models/Operations/DeleteProjectResponseBody.php:
     last_write_checksum: sha1:f2e3f57e6e1c383dd374647b95d31bfec55f51e9
+  src/Models/Operations/DeleteRuleRequest.php:
+    last_write_checksum: sha1:c6e51fb33e3fe849b9853f6f8d2ac70d6646f59d
+  src/Models/Operations/DeleteRuleResponse.php:
+    last_write_checksum: sha1:271c63687ff343280a18a41f4605a77b260a1075
+  src/Models/Operations/DeleteRuleResponseBody.php:
+    last_write_checksum: sha1:8f5cbfc98454528181ab19c2372277d32928f63a
   src/Models/Operations/DeleteWebhookRequest.php:
     last_write_checksum: sha1:8a867b026d229f0a3d247ba595bc1585dea1e486
   src/Models/Operations/DeleteWebhookResponse.php:
@@ -1297,6 +1545,8 @@ trackedFiles:
     last_write_checksum: sha1:cca38520f1f97e9b3d93c1b338e70e59a9068bf8
   src/Models/Operations/Evaluation.php:
     last_write_checksum: sha1:a63ce92e36cae2dc2be9305d04d3893d6a442ee4
+  src/Models/Operations/EvaluationMode.php:
+    last_write_checksum: sha1:390a689bb14c09cebccd91a0de7d81fd44a14dc6
   src/Models/Operations/ExecuteActionRequest.php:
     last_write_checksum: sha1:ad852b1645811a78be00900705b5d423a5c1df9b
   src/Models/Operations/ExecuteActionRequestBody.php:
@@ -1356,7 +1606,9 @@ trackedFiles:
   src/Models/Operations/GetAnalyticsAutomationResponse.php:
     last_write_checksum: sha1:9a94dc64e7d93693396becb6bfd45daa413c8c1a
   src/Models/Operations/GetAnalyticsAutomationResponseBody.php:
-    last_write_checksum: sha1:8d759407963884a8022c21acfafb40068301b46b
+    last_write_checksum: sha1:60b792d4b4ab8f295dc3a807a7ec4b1975680eb7
+  src/Models/Operations/GetAnalyticsAutomationRule.php:
+    last_write_checksum: sha1:a9e298329aab95e30aed55043a08019ae643e4a3
   src/Models/Operations/GetAnalyticsChannelsQueryParamRange.php:
     last_write_checksum: sha1:db54d9e6bee4e0de3fc23efdf2959dc39dcd8fe2
   src/Models/Operations/GetAnalyticsChannelsRangeResponse.php:
@@ -1403,10 +1655,28 @@ trackedFiles:
     last_write_checksum: sha1:38a3bb0d876cc0f937e63200dbad571db6768a1d
   src/Models/Operations/GetAuthorResponse.php:
     last_write_checksum: sha1:e5c6517e769fc7b0c5d8139327b1d12926dff8da
+  src/Models/Operations/GetChannelGuidelinesRequest.php:
+    last_write_checksum: sha1:c5109761e1e1ed491b7ac8f13c01e011b2e326e7
+  src/Models/Operations/GetChannelGuidelinesResponse.php:
+    last_write_checksum: sha1:d35e32b5aa9317e1efd87bcb913de4259e448c41
+  src/Models/Operations/GetChannelGuidelinesResponseBody.php:
+    last_write_checksum: sha1:d86e721f803bff3aa4bfd1cf692570ab49aa8451
+  src/Models/Operations/GetChannelPoliciesRequest.php:
+    last_write_checksum: sha1:f1d9584c35183263b65ca6613db0bd1a5ad120cf
+  src/Models/Operations/GetChannelPoliciesResponse.php:
+    last_write_checksum: sha1:34d41ac11f35e089c3997c94a8922dec71f27b79
+  src/Models/Operations/GetChannelPoliciesResponseBody.php:
+    last_write_checksum: sha1:52613995d1a89fe13e9e17372efe5348f44ca8f5
   src/Models/Operations/GetChannelRequest.php:
     last_write_checksum: sha1:112adad824fa2c4bc11a66eac391081ff1942e03
   src/Models/Operations/GetChannelResponse.php:
     last_write_checksum: sha1:7e762473ef9d29b3742a67ea419f2d575f3af84a
+  src/Models/Operations/GetChannelWordlistsRequest.php:
+    last_write_checksum: sha1:3fa4c50c8f664e56e3434aec515844b7b57ee20e
+  src/Models/Operations/GetChannelWordlistsResponse.php:
+    last_write_checksum: sha1:cbe10a4decc11c4d5e8153fc9c09a3814f1d977a
+  src/Models/Operations/GetChannelWordlistsResponseBody.php:
+    last_write_checksum: sha1:be2304cd9ce061e1772c818b25327957a8a3920d
   src/Models/Operations/GetProjectRequest.php:
     last_write_checksum: sha1:8e4f46e08da93523917dc6a6ee7a0ddb178240d3
   src/Models/Operations/GetProjectResponse.php:
@@ -1423,6 +1693,16 @@ trackedFiles:
     last_write_checksum: sha1:dde9ab723d155e5e55f60e1c498d32c47181533d
   src/Models/Operations/GetQueueStatsResponseBody.php:
     last_write_checksum: sha1:5fb58e703f93ad4da261f38fa486ead6a6b06d2c
+  src/Models/Operations/GetRuleFieldsRequest.php:
+    last_write_checksum: sha1:b29d0b39aa902e81f46b24521e1de2b44232fc40
+  src/Models/Operations/GetRuleFieldsResponse.php:
+    last_write_checksum: sha1:62ae2c1f20067bf0c131ac2c008a71ecbf6c62d7
+  src/Models/Operations/GetRuleFieldsResponseBody.php:
+    last_write_checksum: sha1:b36b73feaedf0228da0cea18a3aa33bdd777b94a
+  src/Models/Operations/GetRuleRequest.php:
+    last_write_checksum: sha1:7aed156bd6fbc7d001c52d3d61f0c8bbe8b71313
+  src/Models/Operations/GetRuleResponse.php:
+    last_write_checksum: sha1:2d7946a25a16a8b82f31ac8b9dbb3ef3e163db67
   src/Models/Operations/GetWebhookEventType.php:
     last_write_checksum: sha1:a687a88ca242e7d02bd37291ac2d182f693b9f64
   src/Models/Operations/GetWebhookPayloadVersion.php:
@@ -1453,8 +1733,6 @@ trackedFiles:
     last_write_checksum: sha1:eac260d8936fc563a654ec54211487493dc20c7e
   src/Models/Operations/GlobalFlaggingMode.php:
     last_write_checksum: sha1:2d8c68b0e929aa884f0dad0bb71a541469a0b66d
-  src/Models/Operations/Guideline.php:
-    last_write_checksum: sha1:90b4817e27b1ca9fcde5a6a37831ed770cb8720d
   src/Models/Operations/Hate.php:
     last_write_checksum: sha1:22f9b66b04e8ca5cf56a08d2eaf6bb71a5529c3c
   src/Models/Operations/IllegalTrade.php:
@@ -1525,6 +1803,12 @@ trackedFiles:
     last_write_checksum: sha1:e8a7e68d5c9c5c7aecd3699d57f2945f3c67097c
   src/Models/Operations/ListQueuesResponseBody.php:
     last_write_checksum: sha1:445f3dafe1f3e84eac017caad557785136865492
+  src/Models/Operations/ListRulesRequest.php:
+    last_write_checksum: sha1:58cffa714be1bb02ecdb937a420b29d3d84acb65
+  src/Models/Operations/ListRulesResponse.php:
+    last_write_checksum: sha1:c82fef5c42581b070b893b98836ba9e099ecbe38
+  src/Models/Operations/ListRulesResponseBody.php:
+    last_write_checksum: sha1:b60a2f60ec7acb568d3cc4c44b59f7e0023eef9f
   src/Models/Operations/ListWebhooksData.php:
     last_write_checksum: sha1:d2c0eb94ea30c94961fa342289ef268498bee7e0
   src/Models/Operations/ListWebhooksEventType.php:
@@ -1567,6 +1851,8 @@ trackedFiles:
     last_write_checksum: sha1:a6ba0792bfe5dd905614317be678d899fb45835f
   src/Models/Operations/PersonalStoryInsight.php:
     last_write_checksum: sha1:faf646f1632dec7f26a732c2d7ba7636d3ce67f7
+  src/Models/Operations/PolicyId.php:
+    last_write_checksum: sha1:f6b084b0670a95ac30792cdc5fe1fde0387046b8
   src/Models/Operations/Political.php:
     last_write_checksum: sha1:c98a4ec1651731a391e32ef0ab1f55290bcdca27
   src/Models/Operations/PreviousPeriod.php:
@@ -1576,7 +1862,7 @@ trackedFiles:
   src/Models/Operations/Promotion.php:
     last_write_checksum: sha1:f77e3d2f92c8b1555c21f0ef92891f064afb32f4
   src/Models/Operations/ReasonCodeEnum.php:
-    last_write_checksum: sha1:6bf4ea761289ac785e0255c7f3804d9565d3cd96
+    last_write_checksum: sha1:709ae9a3569c3bf82687b90db499f7c905c41edb
   src/Models/Operations/Recommendation.php:
     last_write_checksum: sha1:f4c2a466359c4367ee00eee1a64777520561f4df
   src/Models/Operations/RejectContentRequest.php:
@@ -1613,8 +1899,10 @@ trackedFiles:
     last_write_checksum: sha1:c762707b020bd49e5342940627e1babf9142fc64
   src/Models/Operations/ReviewStats.php:
     last_write_checksum: sha1:8800c846cc36f5084e4cfb2084f5189d9dbd5a91
-  src/Models/Operations/Rule.php:
-    last_write_checksum: sha1:2ea03bccc9e095c4c8da2b9a94269c448d5c2c7a
+  src/Models/Operations/RuleDefaultAction.php:
+    last_write_checksum: sha1:3b7b60add230bf02991970cd2040005230caeea8
+  src/Models/Operations/RuleEvaluationMode.php:
+    last_write_checksum: sha1:a5f75bc9cdb557f9f48b1ef0cadb1cc3cf619d9f
   src/Models/Operations/Scores.php:
     last_write_checksum: sha1:7d134a524f316f12841ac3657207ca12d680ed83
   src/Models/Operations/SelfHarm.php:
@@ -1629,12 +1917,28 @@ trackedFiles:
     last_write_checksum: sha1:fe40791714554c7e385c42d7047403c96bb79396
   src/Models/Operations/SexualSolicitation.php:
     last_write_checksum: sha1:4dd91ba7d986420ebe9a62f38f71424b1a689ee5
+  src/Models/Operations/Signal.php:
+    last_write_checksum: sha1:c947c3f5cd42fec106835cd6065b61625e284813
   src/Models/Operations/SignalsRequest.php:
     last_write_checksum: sha1:7e04252d0fbc5ab89e01f6d3176420ba0f5fd76f
   src/Models/Operations/SignalsResponse.php:
     last_write_checksum: sha1:def75e4b92c4ea9f8e01724d9ff1847e261b976e
+  src/Models/Operations/SimulateRulesAction.php:
+    last_write_checksum: sha1:d54606e9b0c1e2dfd38836711873ed9cdf217a43
+  src/Models/Operations/SimulateRulesRequest.php:
+    last_write_checksum: sha1:80fcae9bd245679cbdb6f744b5edcd2ea00d0f89
+  src/Models/Operations/SimulateRulesRequestBody.php:
+    last_write_checksum: sha1:e96d40c39d3b82ad5b2d617d328c3039b93abfae
+  src/Models/Operations/SimulateRulesResponse.php:
+    last_write_checksum: sha1:9a5818bd244a6cd837f9c0fe8633c255e521393e
+  src/Models/Operations/SimulateRulesResponseBody.php:
+    last_write_checksum: sha1:a221ca50669b0ce55739749543cf0618b9e67854
+  src/Models/Operations/SimulateRulesRule.php:
+    last_write_checksum: sha1:f45ba384cd7b9a7121a99b16c2786836fd75f62d
+  src/Models/Operations/Simulated.php:
+    last_write_checksum: sha1:0797985d044c2efcb10c6a0f0914c50e41c4b389
   src/Models/Operations/Sort.php:
-    last_write_checksum: sha1:8ae288dc521988dcbfebae3ddc0e53959bdc197a
+    last_write_checksum: sha1:1c519243572868034035a6ddd8525a4298e56737
   src/Models/Operations/SortBy.php:
     last_write_checksum: sha1:5958d560878c915648566a433afc382a2c010d11
   src/Models/Operations/SortDirection.php:
@@ -1645,14 +1949,16 @@ trackedFiles:
     last_write_checksum: sha1:5463f9d553e47cd3cf501022f832853f73103fee
   src/Models/Operations/SubmitContentAuthor.php:
     last_write_checksum: sha1:be7aaf6f8ab2c578be4ef48b888b960b50bb6910
+  src/Models/Operations/SubmitContentGuideline.php:
+    last_write_checksum: sha1:b026b4193e8f83d09f6fcbc7f5dc784b5dd3285d
   src/Models/Operations/SubmitContentRequest.php:
     last_write_checksum: sha1:0c4dc9142e0ef4d6e38efc6ff080c789f292f4fe
   src/Models/Operations/SubmitContentRequestBody.php:
-    last_write_checksum: sha1:d55aeeeaf7629364ca7d569e39b0b2091a6bf621
+    last_write_checksum: sha1:d2dbe9a566269652921f2872314864ee6689ad0f
   src/Models/Operations/SubmitContentResponse.php:
     last_write_checksum: sha1:69f1b46bd44843fddb5c9ac81e89607ad6ca0019
   src/Models/Operations/SubmitContentResponseBody.php:
-    last_write_checksum: sha1:1b1de76a0c0045485bbfe5060550b5b5867ced2e
+    last_write_checksum: sha1:399c105d81308555f84227d36297fef869ed7e21
   src/Models/Operations/SuspendAuthorRequest.php:
     last_write_checksum: sha1:fd49864a80df1f6a35a1ffa2654251a7b0995317
   src/Models/Operations/SuspendAuthorRequestBody.php:
@@ -1667,6 +1973,8 @@ trackedFiles:
     last_write_checksum: sha1:1994b09298ede440ecd9d0486a250533df9ce64f
   src/Models/Operations/Threat.php:
     last_write_checksum: sha1:efb18420ee2927e7369d4aa54356e1715978db02
+  src/Models/Operations/TimeRange.php:
+    last_write_checksum: sha1:fe5fe102c93f99bf2632dc0288541b6cd04f1821
   src/Models/Operations/Tobacco.php:
     last_write_checksum: sha1:f3e92463a1ad04b8e5c85ec0673225ffd0231857
   src/Models/Operations/TopReviewer.php:
@@ -1739,18 +2047,56 @@ trackedFiles:
     last_write_checksum: sha1:d63f1a49b11e82f0c9e3cf9f4ad21570fc8ac28a
   src/Models/Operations/UpdateChannelContentType.php:
     last_write_checksum: sha1:d93ba888845a05a4695433ab849b2cecb73e7110
+  src/Models/Operations/UpdateChannelGuidelinesGuideline.php:
+    last_write_checksum: sha1:6aedc0a5df35e33752f19aa9e2bb709884c0567d
+  src/Models/Operations/UpdateChannelGuidelinesRequest.php:
+    last_write_checksum: sha1:191f5ef9f61fa31426defdfd85529fc28802b871
+  src/Models/Operations/UpdateChannelGuidelinesRequestBody.php:
+    last_write_checksum: sha1:270132e7a15f2aff9da1ffe268b2f699f99b1deb
+  src/Models/Operations/UpdateChannelGuidelinesResponse.php:
+    last_write_checksum: sha1:34ea0564a8a8734f89bdfa55eca182a47dd99067
+  src/Models/Operations/UpdateChannelGuidelinesResponseBody.php:
+    last_write_checksum: sha1:05c1593331dddd7d7e6c9eb52a64161b76a609c6
+  src/Models/Operations/UpdateChannelPoliciesPolicy.php:
+    last_write_checksum: sha1:e84e020af3fbc66250e87cc7d9d9ad2fe8959441
+  src/Models/Operations/UpdateChannelPoliciesRequest.php:
+    last_write_checksum: sha1:1db33f78900e0e8529cf9829cb271602d775e2eb
+  src/Models/Operations/UpdateChannelPoliciesRequestBody.php:
+    last_write_checksum: sha1:a8b96ed11f825ea320fee1eb89702fd0a1d1a819
+  src/Models/Operations/UpdateChannelPoliciesResponse.php:
+    last_write_checksum: sha1:0a8d69a1ea81da58ce4a4f77b799faecd8c21fa2
+  src/Models/Operations/UpdateChannelPoliciesResponseBody.php:
+    last_write_checksum: sha1:65b02bb60ee9db55da5624b085f92fe62c47ee2d
   src/Models/Operations/UpdateChannelRequest.php:
     last_write_checksum: sha1:5f0edf9981a6f82611b3042ecf85b8358555ba84
   src/Models/Operations/UpdateChannelRequestBody.php:
-    last_write_checksum: sha1:ec95ddd4baafaf005113151a80ae6968b3242efe
+    last_write_checksum: sha1:1d2bc5a128e8b271a71fe10857978cd4ba0a3dec
   src/Models/Operations/UpdateChannelResponse.php:
     last_write_checksum: sha1:649b06d299af965843578aad5a5f0aa0aecd8a47
+  src/Models/Operations/UpdateChannelWordlistsRequest.php:
+    last_write_checksum: sha1:af6c15ed9a6e89e71088252d79403ce725a63abf
+  src/Models/Operations/UpdateChannelWordlistsRequestBody.php:
+    last_write_checksum: sha1:cb1f12f42ca7e1f0ea84ec0aa030f659a0b9351d
+  src/Models/Operations/UpdateChannelWordlistsResponse.php:
+    last_write_checksum: sha1:b63e3f4d7c96221fc5396c1b193c6622d363bcba
+  src/Models/Operations/UpdateChannelWordlistsResponseBody.php:
+    last_write_checksum: sha1:bc88c7c5351cf2a62cb8865b493e4c39ed672d5e
+  src/Models/Operations/UpdateChannelWordlistsType.php:
+    last_write_checksum: sha1:08433404d7159df860d03e8567d426b8675172d2
   src/Models/Operations/UpdateProjectRequest.php:
     last_write_checksum: sha1:4c80a0b3991be00a416a4dda0feac16adf90a0cb
   src/Models/Operations/UpdateProjectRequestBody.php:
     last_write_checksum: sha1:02c3a67009c3ebd10a1b2ccb6f46b828e104024c
   src/Models/Operations/UpdateProjectResponse.php:
     last_write_checksum: sha1:17a9f796da9730cf62efa03de488758971f4f62f
+  src/Models/Operations/UpdateRuleAction.php:
+    last_write_checksum: sha1:6868fb1801480c564994de771ef0a743962b1efa
+  src/Models/Operations/UpdateRuleRequest.php:
+    last_write_checksum: sha1:e0cc73419b4200accef36d60bb95b3cfd40c27cb
+  src/Models/Operations/UpdateRuleRequestBody.php:
+    last_write_checksum: sha1:5b00c55ab21f71146fe67b659a058e97e26c3039
+  src/Models/Operations/UpdateRuleResponse.php:
+    last_write_checksum: sha1:592c0c15da1886c4e7384710081ebab86b8b9da4
   src/Models/Operations/UpdateWebhookEventTypeRequest.php:
     last_write_checksum: sha1:1bea8d83194fed68a56affc9adfe5caf0dcb7706
   src/Models/Operations/UpdateWebhookEventTypeResponse.php:
@@ -1773,6 +2119,12 @@ trackedFiles:
     last_write_checksum: sha1:99c99fa27ae44ecb656ddf7d1213e517bc36cec9
   src/Models/Operations/UpdateWordlistResponseBody.php:
     last_write_checksum: sha1:07ba09b9add0fb691106e39cc460b84f2314c4e8
+  src/Models/Operations/UpgradeChannelPolicyRequest.php:
+    last_write_checksum: sha1:00a0d922d322f5b1da053052f5de4d4a930f5c8c
+  src/Models/Operations/UpgradeChannelPolicyResponse.php:
+    last_write_checksum: sha1:12b9079334b7f3c312e4768d671c863651676103
+  src/Models/Operations/UpgradeChannelPolicyResponseBody.php:
+    last_write_checksum: sha1:8bc47046fba789d2c2667268debb31b6a7142691
   src/Models/Operations/Value.php:
     last_write_checksum: sha1:62d4b0f77e8989e7efba74a6d3ddcd5a9d4777f5
   src/Models/Operations/Verdict.php:
@@ -1787,16 +2139,22 @@ trackedFiles:
     last_write_checksum: sha1:b6213a1598039219860ae8199dd7c2398f34c050
   src/Models/Operations/Weapons.php:
     last_write_checksum: sha1:6f08c11a3765a35008407445842f40c1b602db24
+  src/Models/Operations/Wordlist.php:
+    last_write_checksum: sha1:b12b492898f7c21141230816a685b3fee3de741f
   src/ModerationApi.php:
-    last_write_checksum: sha1:3fdd8d6b53fe118143b31df929d5392e2f0f0fb9
+    last_write_checksum: sha1:6c1bb4e63707bb27448f1fcef8f75731453f6315
   src/ModerationApiBuilder.php:
     last_write_checksum: sha1:16809f5bed82b4ad4c18f3322de18d04e32a372d
+  src/Policies.php:
+    last_write_checksum: sha1:a07af9dc6f5afde0578ea4fa2559995ed7c9536b
   src/Projects.php:
     last_write_checksum: sha1:4be77e8c953851703399bb93d829273c7e839333
   src/Queue.php:
     last_write_checksum: sha1:be966a810109ae154cee3d97d78b3dec2c7512ef
+  src/Rules.php:
+    last_write_checksum: sha1:2574824eb848360e582fe9241ad0f8a4075901c2
   src/SDKConfiguration.php:
-    last_write_checksum: sha1:d94629e6785e23d2f3eae32160d246604ef5724d
+    last_write_checksum: sha1:fb9aae471e87833318ef78fba6fbd03b9f113dc2
   src/Utils/BigDecimalHandler.php:
     last_write_checksum: sha1:2d36b5ae690b042acfcdfe7e7277d44c5055416f
   src/Utils/BigIntHandler.php:
@@ -1873,6 +2231,8 @@ trackedFiles:
     last_write_checksum: sha1:bcaee6b9579d83bca24b0082b34d43af8ae3ec48
   src/Wordlist.php:
     last_write_checksum: sha1:a29d7b86819721c6991a9495b83f454fff5f12dc
+  src/Wordlists.php:
+    last_write_checksum: sha1:edef1fab158cbfa41d31838b9ec00d9a186ea881
   src/Words.php:
     last_write_checksum: sha1:4637eb2d0b501a92de44a21f70e7326408ff892b
 examples:
@@ -2522,7 +2882,7 @@ examples:
           pageSize: 20
       responses:
         "200":
-          application/json: {"data": [{"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": "within greedily why primary ceramics that pricey trash", "isDefault": false, "contentType": "post", "flaggingMode": "ACTIVE", "contextEnabled": true, "enableImageModeration": false, "enableVideoModeration": false, "enableAudioModeration": true, "enableVoiceModeration": true, "includeTranscriptInResponse": true, "transcriptionQuality": "SPEED", "unicodeSpoofDetectionEnabled": true, "frameCaptureInterval": 9833.48, "maxFramesPerVideo": 441460, "spreadFrames": false, "createdAt": "1725717609091", "updatedAt": "1735644620528"}], "pagination": {"page": 16950, "pageSize": 792684, "total": 944522, "totalPages": 636345, "hasMore": false}}
+          application/json: {"data": [{"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": "within greedily why primary ceramics that pricey trash", "isDefault": false, "contentType": "post", "flaggingMode": "ACTIVE", "contextEnabled": true, "enableImageModeration": false, "enableVideoModeration": false, "enableAudioModeration": true, "enableVoiceModeration": true, "includeTranscriptInResponse": true, "transcriptionQuality": "SPEED", "unicodeSpoofDetectionEnabled": true, "frameCaptureInterval": 9833.48, "maxFramesPerVideo": 441460, "spreadFrames": false, "ruleEvaluationMode": "FIRST_MATCH", "ruleDefaultAction": "allow", "severityTriageEnabled": false, "severityThresholdReview": 521120, "severityThresholdBlock": 257555, "casebookRuleEnabled": false, "casebookRulePosition": 81380, "createdAt": "1725717609091", "updatedAt": "1735644620528"}], "pagination": {"page": 16950, "pageSize": 792684, "total": 944522, "totalPages": 636345, "hasMore": false}}
         "401":
           application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://authentic-dress.name/"}
         "403":
@@ -2540,7 +2900,7 @@ examples:
         application/json: {"name": "<value>"}
       responses:
         "200":
-          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": "regular ouch unlike slow fondly finally meanwhile though toaster", "isDefault": false, "contentType": "voice", "flaggingMode": "ACTIVE", "contextEnabled": false, "enableImageModeration": false, "enableVideoModeration": true, "enableAudioModeration": false, "enableVoiceModeration": true, "includeTranscriptInResponse": true, "transcriptionQuality": "BALANCED", "unicodeSpoofDetectionEnabled": true, "frameCaptureInterval": 9068.96, "maxFramesPerVideo": 217785, "spreadFrames": true, "createdAt": "1709542405374", "updatedAt": "1735665242908"}
+          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": "regular ouch unlike slow fondly finally meanwhile though toaster", "isDefault": false, "contentType": "voice", "flaggingMode": "ACTIVE", "contextEnabled": false, "enableImageModeration": false, "enableVideoModeration": true, "enableAudioModeration": false, "enableVoiceModeration": true, "includeTranscriptInResponse": true, "transcriptionQuality": "BALANCED", "unicodeSpoofDetectionEnabled": true, "frameCaptureInterval": 9068.96, "maxFramesPerVideo": 217785, "spreadFrames": true, "ruleEvaluationMode": "MOST_RESTRICTIVE", "ruleDefaultAction": "reject", "severityTriageEnabled": false, "severityThresholdReview": 893064, "severityThresholdBlock": 522122, "casebookRuleEnabled": false, "casebookRulePosition": 602563, "createdAt": "1709542405374", "updatedAt": "1735665242908"}
         "400":
           application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://experienced-jazz.name/"}
         "401":
@@ -2558,7 +2918,7 @@ examples:
           id: "<id>"
       responses:
         "200":
-          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": null, "isDefault": true, "contentType": "event", "flaggingMode": "DRY_RUN", "contextEnabled": false, "enableImageModeration": false, "enableVideoModeration": false, "enableAudioModeration": false, "enableVoiceModeration": true, "includeTranscriptInResponse": true, "transcriptionQuality": "SPEED", "unicodeSpoofDetectionEnabled": false, "frameCaptureInterval": 9732.58, "maxFramesPerVideo": 449675, "spreadFrames": false, "createdAt": "1709021755362", "updatedAt": "1735658089359"}
+          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": null, "isDefault": true, "contentType": "event", "flaggingMode": "DRY_RUN", "contextEnabled": false, "enableImageModeration": false, "enableVideoModeration": false, "enableAudioModeration": false, "enableVoiceModeration": true, "includeTranscriptInResponse": true, "transcriptionQuality": "SPEED", "unicodeSpoofDetectionEnabled": false, "frameCaptureInterval": 9732.58, "maxFramesPerVideo": 449675, "spreadFrames": false, "ruleEvaluationMode": "MOST_RESTRICTIVE", "ruleDefaultAction": "review", "severityTriageEnabled": true, "severityThresholdReview": 531540, "severityThresholdBlock": 193584, "casebookRuleEnabled": false, "casebookRulePosition": 998383, "createdAt": "1709021755362", "updatedAt": "1735658089359"}
         "401":
           application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://orderly-lace.com"}
         "403":
@@ -2576,7 +2936,7 @@ examples:
         application/json: {}
       responses:
         "200":
-          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": "utterly taxicab rebuild amid common searchingly", "isDefault": false, "contentType": "comment", "flaggingMode": "ACTIVE", "contextEnabled": false, "enableImageModeration": true, "enableVideoModeration": false, "enableAudioModeration": true, "enableVoiceModeration": false, "includeTranscriptInResponse": true, "transcriptionQuality": "SPEED", "unicodeSpoofDetectionEnabled": false, "frameCaptureInterval": 242.32, "maxFramesPerVideo": 79933, "spreadFrames": false, "createdAt": "1714165181265", "updatedAt": "1735635444170"}
+          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": "utterly taxicab rebuild amid common searchingly", "isDefault": false, "contentType": "comment", "flaggingMode": "ACTIVE", "contextEnabled": false, "enableImageModeration": true, "enableVideoModeration": false, "enableAudioModeration": true, "enableVoiceModeration": false, "includeTranscriptInResponse": true, "transcriptionQuality": "SPEED", "unicodeSpoofDetectionEnabled": false, "frameCaptureInterval": 242.32, "maxFramesPerVideo": 79933, "spreadFrames": false, "ruleEvaluationMode": "FIRST_MATCH", "ruleDefaultAction": "allow", "severityTriageEnabled": false, "severityThresholdReview": 459965, "severityThresholdBlock": 707338, "casebookRuleEnabled": true, "casebookRulePosition": 452237, "createdAt": "1714165181265", "updatedAt": "1735635444170"}
         "400":
           application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://jam-packed-midwife.net"}
         "401":
@@ -2614,7 +2974,7 @@ examples:
         application/json: {}
       responses:
         "200":
-          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": null, "isDefault": true, "contentType": "event", "flaggingMode": "DRY_RUN", "contextEnabled": false, "enableImageModeration": true, "enableVideoModeration": true, "enableAudioModeration": true, "enableVoiceModeration": false, "includeTranscriptInResponse": true, "transcriptionQuality": "BALANCED", "unicodeSpoofDetectionEnabled": false, "frameCaptureInterval": 3446.41, "maxFramesPerVideo": 287196, "spreadFrames": false, "createdAt": "1727448237026", "updatedAt": "1735634690271"}
+          application/json: {"id": "<id>", "projectId": "<id>", "key": "<key>", "name": "<value>", "description": null, "isDefault": true, "contentType": "event", "flaggingMode": "DRY_RUN", "contextEnabled": false, "enableImageModeration": true, "enableVideoModeration": true, "enableAudioModeration": true, "enableVoiceModeration": false, "includeTranscriptInResponse": true, "transcriptionQuality": "BALANCED", "unicodeSpoofDetectionEnabled": false, "frameCaptureInterval": 3446.41, "maxFramesPerVideo": 287196, "spreadFrames": false, "ruleEvaluationMode": "MOST_RESTRICTIVE", "ruleDefaultAction": "review", "severityTriageEnabled": false, "severityThresholdReview": 476384, "severityThresholdBlock": 292280, "casebookRuleEnabled": false, "casebookRulePosition": 463775, "createdAt": "1727448237026", "updatedAt": "1735634690271"}
         "400":
           application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://educated-unblinking.name"}
         "401":
@@ -2938,4 +3298,258 @@ examples:
           application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://flickering-airmail.org/"}
         "429":
           application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://decent-millet.biz"}
+  getChannelPolicies:
+    speakeasy-default-get-channel-policies:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"policies": [{"key": "<key>", "id": "<id>", "type": "classifier", "title": "<value>", "description": "fen validity packaging instead where abnormally daily mundane", "enabled": false, "available": false, "unavailableReason": "<value>", "flag": true, "threshold": 9944.01, "settings": {"key": "<value>", "key1": "<value>", "key2": "<value>"}, "upgradeTo": "<value>"}]}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://total-statue.name/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://responsible-handful.biz"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://whole-tectonics.net"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://bleak-runway.biz/"}
+  updateChannelPolicies:
+    speakeasy-default-update-channel-policies:
+      parameters:
+        path:
+          id: "<id>"
+      requestBody:
+        application/json: {"policies": [{"key": "<key>", "enabled": false}]}
+      responses:
+        "200":
+          application/json: {"policies": []}
+        "400":
+          application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://sorrowful-permafrost.biz/"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://general-dead.net"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://gullible-mythology.com"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://prestigious-baseboard.name/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://meager-coast.net/"}
+  upgradeChannelPolicy:
+    speakeasy-default-upgrade-channel-policy:
+      parameters:
+        path:
+          id: "<id>"
+          policyId: "illicit"
+      responses:
+        "200":
+          application/json: {"successor": "<value>", "rulesUpdated": 914772}
+        "400":
+          application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://memorable-stump.org"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://mealy-fort.name/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://exhausted-swordfish.info"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://shiny-jacket.name"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://poor-experience.info/"}
+  getChannelGuidelines:
+    speakeasy-default-get-channel-guidelines:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"guidelines": [{"key": "<key>", "instructions": "<value>", "flag": true, "threshold": 5403.46}]}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://creative-premeditation.org"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://damaged-honesty.net/"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://spiteful-linseed.biz/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://tender-lady.info/"}
+  updateChannelGuidelines:
+    speakeasy-default-update-channel-guidelines:
+      parameters:
+        path:
+          id: "<id>"
+      requestBody:
+        application/json: {"guidelines": []}
+      responses:
+        "200":
+          application/json: {"guidelines": [{"key": "<key>", "instructions": "<value>", "flag": false, "threshold": null}]}
+        "400":
+          application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://ecstatic-scorn.biz"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://ashamed-tectonics.info/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://miserable-bench.name/"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://watery-futon.biz"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://fragrant-nudge.com/"}
+  getChannelWordlists:
+    speakeasy-default-get-channel-wordlists:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"wordlists": [{"wordlistId": "<id>", "name": "<value>", "key": "<key>", "enabled": false, "type": "PASS_LIST", "mask": "<value>", "threshold": 1380.18}]}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://irresponsible-cheese.name/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://necessary-dime.biz"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://excited-substitution.com/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://vain-tool.name/"}
+  updateChannelWordlists:
+    speakeasy-default-update-channel-wordlists:
+      parameters:
+        path:
+          id: "<id>"
+      requestBody:
+        application/json: {"wordlists": [{"wordlistId": "<id>", "enabled": true}]}
+      responses:
+        "200":
+          application/json: {"wordlists": [{"wordlistId": "<id>", "name": "<value>", "key": "<key>", "enabled": true, "type": "BLOCK_LIST", "mask": "<value>", "threshold": 3092.32}]}
+        "400":
+          application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://lean-dish.biz/"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://dual-amnesty.info/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://radiant-whack.org/"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://secondary-disconnection.net/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://winding-responsibility.net"}
+  listRules:
+    speakeasy-default-list-rules:
+      parameters:
+        path:
+          id: "<id>"
+        query:
+          page: 1
+          pageSize: 20
+      responses:
+        "200":
+          application/json: {"data": [], "pagination": {"page": 71633, "pageSize": 131886, "total": 334242, "totalPages": 951375, "hasMore": true}}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://multicolored-digit.org"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://snappy-scaffold.info/"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://perfumed-kiss.com"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://actual-cosset.org/"}
+  createRule:
+    speakeasy-default-create-rule:
+      parameters:
+        path:
+          id: "<id>"
+      requestBody:
+        application/json: {"name": "<value>", "conditions": [], "action": "review"}
+      responses:
+        "200":
+          application/json: {"id": "<id>", "channelId": "<id>", "key": "<key>", "name": "<value>", "description": "onto pfft mmm exasperation doodle", "priority": 964682, "enabled": true, "conditions": [], "action": "review", "warning": "<value>", "createdAt": "1731942512805", "updatedAt": "1735617840333"}
+        "400":
+          application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://fussy-season.info/"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://quintessential-cruelty.info/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://knotty-comestible.name/"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://rewarding-anticodon.info/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://long-term-almighty.net/"}
+  getRule:
+    speakeasy-default-get-rule:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"id": "<id>", "channelId": "<id>", "key": "<key>", "name": "<value>", "description": "baptise legitimize responsible yowza striking yowza amid past what", "priority": 357928, "enabled": true, "conditions": [[{"field": "<value>", "operator": "lte", "value": "<value>"}], [], []], "action": "reject", "warning": "<value>", "createdAt": "1727289062944", "updatedAt": "1735650623312"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://trustworthy-entry.biz"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://ajar-interior.biz/"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://grimy-populist.name"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://incomplete-pomelo.name"}
+  updateRule:
+    speakeasy-default-update-rule:
+      parameters:
+        path:
+          id: "<id>"
+      requestBody:
+        application/json: {}
+      responses:
+        "200":
+          application/json: {"id": "<id>", "channelId": "<id>", "key": "<key>", "name": "<value>", "description": "snarling blah clamp brr", "priority": 694110, "enabled": true, "conditions": [[{"field": "<value>", "operator": "lt", "value": false}], []], "action": "review", "warning": "<value>", "createdAt": "1726787349857", "updatedAt": "1735676989560"}
+        "400":
+          application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://cooperative-import.info"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://major-battle.com"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://advanced-exasperation.name"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://improbable-junior.com/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://excitable-lift.org/"}
+  deleteRule:
+    speakeasy-default-delete-rule:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"deleted": true, "id": "<id>"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://gracious-drug.net/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://charming-kielbasa.biz/"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://muddy-eternity.net/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://forceful-reasoning.net"}
+  getRuleFields:
+    speakeasy-default-get-rule-fields:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"fields": []}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://whirlwind-devastation.info/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://hungry-lotion.biz"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://unkempt-marten.net/"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://sugary-wafer.com"}
+  simulateRules:
+    speakeasy-default-simulate-rules:
+      parameters:
+        path:
+          id: "<id>"
+      requestBody:
+        application/json: {"rules": []}
+      responses:
+        "200":
+          application/json: {"actual": {"allow": 935827, "review": 825177, "reject": 596786}, "simulated": {"allow": 831210, "review": 152598, "reject": 623884}, "sampleSize": 364742, "timeRange": {"from": "<value>", "to": "<value>"}}
+        "400":
+          application/json: {"type": "invalid_request_error", "code": "invalid_request", "message": "Invalid input data", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://coarse-gray.org/"}
+        "401":
+          application/json: {"type": "authentication_error", "code": "unauthorized", "message": "Authorization not provided", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://unimportant-onset.org/"}
+        "403":
+          application/json: {"type": "permission_error", "code": "permission_denied", "message": "Insufficient access", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://pure-rust.biz"}
+        "404":
+          application/json: {"type": "not_found_error", "code": "resource_not_found", "message": "Not found", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://lasting-signature.name"}
+        "429":
+          application/json: {"type": "rate_limit_error", "code": "rate_limit_exceeded", "message": "Rate limit exceeded", "request_id": "h8fkz6kkzoa446ffve37atys", "doc_url": "https://superior-pharmacopoeia.biz/"}
 examplesVersion: 1.0.2

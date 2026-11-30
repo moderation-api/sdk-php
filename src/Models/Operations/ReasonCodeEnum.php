@@ -22,4 +22,7 @@ enum ReasonCodeEnum: string
     case RuleFallback = 'rule_fallback';
     case ClientOverride = 'client_override';
     case CasebookMatch = 'casebook_match';
+    case CampaignDrift = 'campaign_drift';
+    case CampaignPaused = 'campaign_paused';
+    case BrandBlock = 'brand_block';
 }

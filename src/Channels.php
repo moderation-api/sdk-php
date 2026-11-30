@@ -16,12 +16,21 @@ use Speakeasy\Serializer\DeserializationContext;
 class Channels
 {
     private SDKConfiguration $sdkConfiguration;
+    public Policies $policies;
+
+    public Guidelines $guidelines;
+
+    public Wordlists $wordlists;
+
     /**
      * @param  SDKConfiguration  $sdkConfig
      */
     public function __construct(public SDKConfiguration $sdkConfig)
     {
         $this->sdkConfiguration = $sdkConfig;
+        $this->policies = new Policies($this->sdkConfiguration);
+        $this->guidelines = new Guidelines($this->sdkConfiguration);
+        $this->wordlists = new Wordlists($this->sdkConfiguration);
     }
     /**
      * @param  string  $baseUrl

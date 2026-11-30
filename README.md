@@ -317,6 +317,22 @@ Create the organization client only where you manage projects and channels, for 
 * [delete](docs/sdks/channels/README.md#delete) - Delete a channel
 * [duplicate](docs/sdks/channels/README.md#duplicate) - Duplicate a channel
 
+#### [Channels.Guidelines](docs/sdks/guidelines/README.md)
+
+* [retrieve](docs/sdks/guidelines/README.md#retrieve) - Get channel guidelines
+* [update](docs/sdks/guidelines/README.md#update) - Update channel guidelines
+
+#### [Channels.Policies](docs/sdks/policies/README.md)
+
+* [retrieve](docs/sdks/policies/README.md#retrieve) - Get channel policies
+* [update](docs/sdks/policies/README.md#update) - Update channel policies
+* [upgrade](docs/sdks/policies/README.md#upgrade) - Upgrade a channel policy
+
+#### [Channels.Wordlists](docs/sdks/wordlists/README.md)
+
+* [retrieve](docs/sdks/wordlists/README.md#retrieve) - Get channel wordlists
+* [update](docs/sdks/wordlists/README.md#update) - Update channel wordlists
+
 ### [Content](docs/sdks/content/README.md)
 
 * [reject](docs/sdks/content/README.md#reject) - Reject content
@@ -352,6 +368,16 @@ Create the organization client only where you manage projects and channels, for 
 * [resolve](docs/sdks/items/README.md#resolve) - Resolve a queue item
 * [resolveMany](docs/sdks/items/README.md#resolvemany) - Resolve queue items
 * [unresolve](docs/sdks/items/README.md#unresolve) - Unresolve a queue item
+
+### [Rules](docs/sdks/rules/README.md)
+
+* [list](docs/sdks/rules/README.md#list) - List rules
+* [create](docs/sdks/rules/README.md#create) - Create a rule
+* [retrieve](docs/sdks/rules/README.md#retrieve) - Get a rule
+* [update](docs/sdks/rules/README.md#update) - Update a rule
+* [delete](docs/sdks/rules/README.md#delete) - Delete a rule
+* [fields](docs/sdks/rules/README.md#fields) - Get rule fields
+* [simulate](docs/sdks/rules/README.md#simulate) - Simulate rules
 
 ### [Webhooks](docs/sdks/webhooks/README.md)
 
