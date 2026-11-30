@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 0199302d-9d48-4081-a021-a66e7a11ce41
 management:
-  docChecksum: 44e03b2ba8e1cfb8a7b1a43f77e7e69a
+  docChecksum: 121c8c51b4e68a0741a2032b8a97c8a7
   docVersion: 1.1.0
   speakeasyVersion: internal
   generationVersion: internal
-  releaseVersion: 1.5.0
-  configChecksum: 89b0ece60d4724cedee3ea727e567e05
+  releaseVersion: 1.6.0
+  configChecksum: bc98a1711ba888e517d87e42d56a12b6
   repoURL: https://github.com/moderation-api/sdk-php
   installationURL: https://github.com/moderation-api/sdk-php.git
   published: true
@@ -338,9 +338,9 @@ trackedFiles:
   docs/Models/Operations/CreateRuleResponse.md:
     last_write_checksum: sha1:9dee264ba51208a63cb9144a4e94e76119234929
   docs/Models/Operations/CreateWebhookEventTypeRequest.md:
-    last_write_checksum: sha1:6a6ff911ce60389c145d141c7abe337868ebd02d
+    last_write_checksum: sha1:b6f60f736babfca66b80f695ff3d6091ae21bfd4
   docs/Models/Operations/CreateWebhookEventTypeResponse.md:
-    last_write_checksum: sha1:2d449ef237ccbdbb8ec32a8a4974e212b71fdfba
+    last_write_checksum: sha1:4c3b53e8c9cead226cc826dce50df4010ba29d1e
   docs/Models/Operations/CreateWebhookPayloadVersion.md:
     last_write_checksum: sha1:2014e238e3e3f1e845d0edc6d69b0fc3608d6752
   docs/Models/Operations/CreateWebhookRequest.md:
@@ -600,7 +600,7 @@ trackedFiles:
   docs/Models/Operations/GetRuleResponse.md:
     last_write_checksum: sha1:f170fdb13507f9767c9558be90d519fc329558d3
   docs/Models/Operations/GetWebhookEventType.md:
-    last_write_checksum: sha1:8286461c90474a38d54a1620466f3c5eabb1995f
+    last_write_checksum: sha1:e69db232a2a57158ee49721f4ff1d337d59d56e1
   docs/Models/Operations/GetWebhookPayloadVersion.md:
     last_write_checksum: sha1:85d85e2b79ffc5dff2bf655e31bc2f841b013343
   docs/Models/Operations/GetWebhookRequest.md:
@@ -710,7 +710,7 @@ trackedFiles:
   docs/Models/Operations/ListWebhooksData.md:
     last_write_checksum: sha1:38ccc106459f0d87d574b06b6b032279de307181
   docs/Models/Operations/ListWebhooksEventType.md:
-    last_write_checksum: sha1:463d464417bae09a4b984ad8c9df3f24447fac09
+    last_write_checksum: sha1:4f5af19165dce6a5442f39890ec89ae06953defb
   docs/Models/Operations/ListWebhooksPayloadVersion.md:
     last_write_checksum: sha1:340572c959aa5cdc165bc4e72868880bd774fd5f
   docs/Models/Operations/ListWebhooksRequest.md:
@@ -1004,9 +1004,9 @@ trackedFiles:
   docs/Models/Operations/UpdateRuleResponse.md:
     last_write_checksum: sha1:89b92aadfff354855af759146d1662ebc7b2413d
   docs/Models/Operations/UpdateWebhookEventTypeRequest.md:
-    last_write_checksum: sha1:d50027883c96fc7ac8d0ac7a20efeb778f095216
+    last_write_checksum: sha1:3fb4b2e58df11e8886db3d5f6f173d06519ff2ed
   docs/Models/Operations/UpdateWebhookEventTypeResponse.md:
-    last_write_checksum: sha1:1c3eb8f00ffbf5ad724ce3739dbfbea25b57b3d6
+    last_write_checksum: sha1:e46d056cc616e11eaa7223d47393cf59388eddba
   docs/Models/Operations/UpdateWebhookPayloadVersion.md:
     last_write_checksum: sha1:a7b148d92f1d18cfb79b16fa3d716ed4593a28d5
   docs/Models/Operations/UpdateWebhookRequest.md:
@@ -1442,9 +1442,9 @@ trackedFiles:
   src/Models/Operations/CreateRuleResponse.php:
     last_write_checksum: sha1:e5930d1877a34a9539f6065bc9e26d7ce38d73be
   src/Models/Operations/CreateWebhookEventTypeRequest.php:
-    last_write_checksum: sha1:b0def24018c15affa014075eb4eae1fde7c14858
+    last_write_checksum: sha1:6e8e53a1c8443e986def826c580a636d09747f9e
   src/Models/Operations/CreateWebhookEventTypeResponse.php:
-    last_write_checksum: sha1:d6a6688567af888bf96387685b35059e8af8162f
+    last_write_checksum: sha1:6ad98cb9023de41135d5d3719429e4d17c624c20
   src/Models/Operations/CreateWebhookPayloadVersion.php:
     last_write_checksum: sha1:dcddf61864e95fb647b43c892473995e7feb2560
   src/Models/Operations/CreateWebhookRequest.php:
@@ -1704,7 +1704,7 @@ trackedFiles:
   src/Models/Operations/GetRuleResponse.php:
     last_write_checksum: sha1:2d7946a25a16a8b82f31ac8b9dbb3ef3e163db67
   src/Models/Operations/GetWebhookEventType.php:
-    last_write_checksum: sha1:a687a88ca242e7d02bd37291ac2d182f693b9f64
+    last_write_checksum: sha1:b9e029d32f6218fe7c4cfe771954d42e1c5b8a13
   src/Models/Operations/GetWebhookPayloadVersion.php:
     last_write_checksum: sha1:5ac2d564aa48f415a0fc29c7c89f281fee832f1a
   src/Models/Operations/GetWebhookRequest.php:
@@ -1812,7 +1812,7 @@ trackedFiles:
   src/Models/Operations/ListWebhooksData.php:
     last_write_checksum: sha1:d2c0eb94ea30c94961fa342289ef268498bee7e0
   src/Models/Operations/ListWebhooksEventType.php:
-    last_write_checksum: sha1:7059641b5218d6c322256601fcd31309f537bf02
+    last_write_checksum: sha1:7948aa5867ecb7e8714f1789fa6ae8dd8aebf6b5
   src/Models/Operations/ListWebhooksPayloadVersion.php:
     last_write_checksum: sha1:fbeca33e8478ebfc89591df3e1b7b7fdf8527a9e
   src/Models/Operations/ListWebhooksRequest.php:
@@ -2098,9 +2098,9 @@ trackedFiles:
   src/Models/Operations/UpdateRuleResponse.php:
     last_write_checksum: sha1:592c0c15da1886c4e7384710081ebab86b8b9da4
   src/Models/Operations/UpdateWebhookEventTypeRequest.php:
-    last_write_checksum: sha1:1bea8d83194fed68a56affc9adfe5caf0dcb7706
+    last_write_checksum: sha1:867f32d11aae1e1e2b55f0e0fa43d5d990381c2b
   src/Models/Operations/UpdateWebhookEventTypeResponse.php:
-    last_write_checksum: sha1:1fb539eed6ad351bfe2c1f1d84cdc633411ec348
+    last_write_checksum: sha1:f0f37d7c3bdcf44c45e404b14744f6e059977e94
   src/Models/Operations/UpdateWebhookPayloadVersion.php:
     last_write_checksum: sha1:ab86561e2cdf2076c60459152bf356b480b35b2e
   src/Models/Operations/UpdateWebhookRequest.php:
@@ -2154,7 +2154,7 @@ trackedFiles:
   src/Rules.php:
     last_write_checksum: sha1:2574824eb848360e582fe9241ad0f8a4075901c2
   src/SDKConfiguration.php:
-    last_write_checksum: sha1:fb9aae471e87833318ef78fba6fbd03b9f113dc2
+    last_write_checksum: sha1:2d3e7ecc1d4d873dee2c3fe761666b68e1854b5a
   src/Utils/BigDecimalHandler.php:
     last_write_checksum: sha1:2d36b5ae690b042acfcdfe7e7277d44c5055416f
   src/Utils/BigIntHandler.php:

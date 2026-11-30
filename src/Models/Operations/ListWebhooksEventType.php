@@ -22,4 +22,13 @@ enum ListWebhooksEventType: string
     case AuthorUpdated = 'AUTHOR_UPDATED';
     case AuthorTrustLevelChanged = 'AUTHOR_TRUST_LEVEL_CHANGED';
     case AuthorAction = 'AUTHOR_ACTION';
+    case CampaignPaused = 'CAMPAIGN_PAUSED';
+    case CampaignResumed = 'CAMPAIGN_RESUMED';
+    case BrandBlocked = 'BRAND_BLOCKED';
+    case BrandEnabled = 'BRAND_ENABLED';
+    case CampaignClusterNew = 'CAMPAIGN_CLUSTER_NEW';
+    case CampaignClusterAllowed = 'CAMPAIGN_CLUSTER_ALLOWED';
+    case CampaignClusterRejected = 'CAMPAIGN_CLUSTER_REJECTED';
+    case CampaignNewBrandName = 'CAMPAIGN_NEW_BRAND_NAME';
+    case CampaignNewWebsite = 'CAMPAIGN_NEW_WEBSITE';
 }
