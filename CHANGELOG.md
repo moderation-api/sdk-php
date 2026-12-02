@@ -1,5 +1,40 @@
 # Changelog
 
+## 1.7.0 (2026-12-02)
+
+Full Changelog: [v1.6.0...v1.7.0](https://github.com/moderation-api/sdk-php/compare/v1.6.0...v1.7.0)
+
+### ⚠ Breaking changes
+
+- `POST webhook:campaign.new_brand_name`: added the new required request property `data/object/campaign/useCases`
+- `POST webhook:campaign.new_website`: added the new required request property `data/object/campaign/useCases`
+- `POST webhook:campaign.paused`: added the new required request property `data/object/useCases`
+- `POST webhook:campaign.resumed`: added the new required request property `data/object/useCases`
+- `POST webhook:campaign_cluster.allowed`: added the new required request property `data/object/campaign/useCases`
+- `POST webhook:campaign_cluster.new`: added the new required request property `data/object/campaign/useCases`
+- `POST webhook:campaign_cluster.rejected`: added the new required request property `data/object/campaign/useCases`
+
+### API changes
+
+- `POST webhook:campaign.new_brand_name`: removed the request property `data/object/campaign/useCase`
+- `POST webhook:campaign.new_website`: removed the request property `data/object/campaign/useCase`
+- `POST webhook:campaign.paused`: removed the request property `data/object/useCase`
+- `POST webhook:campaign.resumed`: removed the request property `data/object/useCase`
+- `POST webhook:campaign_cluster.allowed`: removed the request property `data/object/campaign/useCase`
+- `POST webhook:campaign_cluster.new`: removed the request property `data/object/campaign/useCase`
+- `POST webhook:campaign_cluster.rejected`: removed the request property `data/object/campaign/useCase`
+- a breaking change was detected but the version is still `1.1.0`
+- `GET /brands`: endpoint added
+- `POST /brands`: endpoint added
+- `DELETE /brands/{id}`: endpoint added
+- `GET /brands/{id}`: endpoint added
+- `PUT /brands/{id}`: endpoint added
+- `GET /campaigns`: endpoint added
+- `POST /campaigns`: endpoint added
+- `DELETE /campaigns/{id}`: endpoint added
+- `GET /campaigns/{id}`: endpoint added
+- `PUT /campaigns/{id}`: endpoint added
+
 ## 1.6.0 (2026-11-30)
 
 Full Changelog: [v1.5.0...v1.6.0](https://github.com/moderation-api/sdk-php/compare/v1.5.0...v1.6.0)

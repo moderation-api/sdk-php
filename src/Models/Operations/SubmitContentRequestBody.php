@@ -87,7 +87,7 @@ class SubmitContentRequestBody
     public ?array $metadata = null;
 
     /**
-     * The messaging campaign (10DLC) that sends this message. Requires the campaign add-on.
+     * The messaging campaign (10DLC) that sends this message. Requires the campaign add-on. Create the campaign with `POST /campaigns` first, so its messages are checked against its registration from the first message.
      *
      * @var ?\ModerationApi\Models\Operations\CampaignRequest $campaign
      */

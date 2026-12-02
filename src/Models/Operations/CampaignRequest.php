@@ -9,11 +9,11 @@ declare(strict_types=1);
 namespace ModerationApi\Models\Operations;
 
 
-/** CampaignRequest - The messaging campaign (10DLC) that sends this message. Requires the campaign add-on. */
+/** CampaignRequest - The messaging campaign (10DLC) that sends this message. Requires the campaign add-on. Create the campaign with `POST /campaigns` first, so its messages are checked against its registration from the first message. */
 class CampaignRequest
 {
     /**
-     * Your ID for the campaign, for example the TCR campaign ID. The campaign is created the first time we see it.
+     * Your ID for the campaign, for example the TCR campaign ID. Create the campaign with `POST /campaigns` before its first message. An unknown ID creates a campaign with no registration.
      *
      * @var string $id
      */

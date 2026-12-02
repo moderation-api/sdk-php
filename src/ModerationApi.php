@@ -49,6 +49,10 @@ class ModerationApi
 
     public Rules $rules;
 
+    public Campaigns $campaigns;
+
+    public Brands $brands;
+
     /**
      * Returns a new instance of the SDK builder used to configure and create the SDK instance.
      *
@@ -78,6 +82,8 @@ class ModerationApi
         $this->projects = new Projects($this->sdkConfiguration);
         $this->channels = new Channels($this->sdkConfiguration);
         $this->rules = new Rules($this->sdkConfiguration);
+        $this->campaigns = new Campaigns($this->sdkConfiguration);
+        $this->brands = new Brands($this->sdkConfiguration);
         $this->initHooks();
 
     }
