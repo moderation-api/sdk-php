@@ -308,6 +308,22 @@ Create the organization client only where you manage projects and channels, for 
 * [suspend](docs/sdks/authors/README.md#suspend) - Suspend author
 * [unblock](docs/sdks/authors/README.md#unblock) - Unblock author
 
+### [Brands](docs/sdks/brands/README.md)
+
+* [list](docs/sdks/brands/README.md#list) - List brands
+* [create](docs/sdks/brands/README.md#create) - Create a brand
+* [retrieve](docs/sdks/brands/README.md#retrieve) - Get a brand
+* [update](docs/sdks/brands/README.md#update) - Update a brand
+* [delete](docs/sdks/brands/README.md#delete) - Delete a brand
+
+### [Campaigns](docs/sdks/campaigns/README.md)
+
+* [list](docs/sdks/campaigns/README.md#list) - List campaigns
+* [create](docs/sdks/campaigns/README.md#create) - Create a campaign
+* [retrieve](docs/sdks/campaigns/README.md#retrieve) - Get a campaign
+* [update](docs/sdks/campaigns/README.md#update) - Update a campaign
+* [delete](docs/sdks/campaigns/README.md#delete) - Delete a campaign
+
 ### [Channels](docs/sdks/channels/README.md)
 
 * [list](docs/sdks/channels/README.md#list) - List channels
