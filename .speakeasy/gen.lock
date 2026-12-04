@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 0199302d-9d48-4081-a021-a66e7a11ce41
 management:
-  docChecksum: b621bd9bf0d8c7d55fec284e3c0b253e
+  docChecksum: 928045c5265b258936a707354c43c3d4
   docVersion: 1.1.0
   speakeasyVersion: internal
   generationVersion: internal
-  releaseVersion: 1.7.0
-  configChecksum: 352b0820b20e6230d969f0c613b5a4bc
+  releaseVersion: 2.0.0
+  configChecksum: b9db2ceff4d4929700a0708cf14e3fe4
   repoURL: https://github.com/moderation-api/sdk-php
   installationURL: https://github.com/moderation-api/sdk-php.git
   published: true
@@ -2362,7 +2362,7 @@ trackedFiles:
   src/Rules.php:
     last_write_checksum: sha1:2574824eb848360e582fe9241ad0f8a4075901c2
   src/SDKConfiguration.php:
-    last_write_checksum: sha1:7a2c96473e74708a2efb1208d1a4fc82d62fd39a
+    last_write_checksum: sha1:44908d4fc24452504a69f9be0024b48db720f2d9
   src/Utils/BigDecimalHandler.php:
     last_write_checksum: sha1:2d36b5ae690b042acfcdfe7e7277d44c5055416f
   src/Utils/BigIntHandler.php:

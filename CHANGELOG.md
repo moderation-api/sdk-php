@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.0.0 (2026-12-04)
+
+Full Changelog: [v1.7.0...v2.0.0](https://github.com/moderation-api/sdk-php/compare/v1.7.0...v2.0.0)
+
+### ⚠ Breaking changes
+
+- `POST webhook:author.action`: added the new required request property `data/object/moderator`
+- `POST webhook:author.blocked`: added the new required request property `data/object/moderator`
+- `POST webhook:author.suspended`: added the new required request property `data/object/moderator`
+- `POST webhook:author.unblocked`: added the new required request property `data/object/moderator`
+- `POST webhook:queue_item.action`: added the new required request property `data/object/moderator`
+- `POST webhook:queue_item.allowed`: added the new required request property `data/object/moderator`
+- `POST webhook:queue_item.rejected`: added the new required request property `data/object/moderator`
+
+### API changes
+
+- a breaking change was detected but the version is still `1.1.0`
+- webhook `queue_item.new` added
+- `POST webhook:queue_item.resolved`: added the new optional request property `data/object/moderator`
+
 ## 1.7.0 (2026-12-02)
 
 Full Changelog: [v1.6.0...v1.7.0](https://github.com/moderation-api/sdk-php/compare/v1.6.0...v1.7.0)
