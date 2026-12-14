@@ -12,7 +12,7 @@ namespace ModerationApi\Models\Operations;
 class FlagRateSpike
 {
     /**
-     * How many times higher the recent flag rate is than the baseline, for example 2.4.
+     * How many times higher the flag rate of the spike day is than the usual rate, for example 2.4.
      *
      * @var float $multiple
      */
@@ -20,7 +20,7 @@ class FlagRateSpike
     public float $multiple;
 
     /**
-     * The flag rate in the last 2 days.
+     * The flag rate of the spike day: today or yesterday.
      *
      * @var float $recentFlagRate
      */
@@ -28,7 +28,7 @@ class FlagRateSpike
     public float $recentFlagRate;
 
     /**
-     * The flag rate in the 30 days before that.
+     * The usual flag rate: the median of the 28 days before the spike day.
      *
      * @var float $baselineFlagRate
      */
@@ -36,7 +36,7 @@ class FlagRateSpike
     public float $baselineFlagRate;
 
     /**
-     * Flagged requests in the last 2 days.
+     * Flagged requests on the spike day.
      *
      * @var int $recentFlagged
      */
@@ -44,7 +44,7 @@ class FlagRateSpike
     public int $recentFlagged;
 
     /**
-     * Requests in the last 2 days.
+     * Requests on the spike day.
      *
      * @var int $recentRequests
      */

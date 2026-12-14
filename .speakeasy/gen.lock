@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 0199302d-9d48-4081-a021-a66e7a11ce41
 management:
-  docChecksum: b621bd9bf0d8c7d55fec284e3c0b253e
+  docChecksum: d15dc023c109c33b522f16c2e2df8454
   docVersion: 1.1.0
   speakeasyVersion: internal
   generationVersion: internal
-  releaseVersion: 1.7.0
-  configChecksum: 352b0820b20e6230d969f0c613b5a4bc
+  releaseVersion: 1.8.0
+  configChecksum: e89d59d44512262efd115d37aec0c7a4
   repoURL: https://github.com/moderation-api/sdk-php
   installationURL: https://github.com/moderation-api/sdk-php.git
   published: true
@@ -492,7 +492,7 @@ trackedFiles:
   docs/Models/Operations/FaceDetection.md:
     last_write_checksum: sha1:2ba4be6e75379a1f03128fa6df42c67fd8908d46
   docs/Models/Operations/FlagRateSpike.md:
-    last_write_checksum: sha1:4b2303c8987a33a95daa7359ce742c6b11371c66
+    last_write_checksum: sha1:35d415dbe07958acec66c1149d9290014a21c51b
   docs/Models/Operations/FlaggingMode.md:
     last_write_checksum: sha1:84d7586419914429a7cd64c837e54bc49896d39d
   docs/Models/Operations/Gambling.md:
@@ -572,7 +572,7 @@ trackedFiles:
   docs/Models/Operations/GetAnalyticsSummaryResponse.md:
     last_write_checksum: sha1:50893604c95b2b63d6f525e31b43ffb3e56913e8
   docs/Models/Operations/GetAnalyticsSummaryResponseBody.md:
-    last_write_checksum: sha1:1d81184f9466c89d208e37ae3c29dd1a2a985be8
+    last_write_checksum: sha1:777ae21d918bcf7795cf7d5c135b6506fb4467ae
   docs/Models/Operations/GetAnalyticsVolumesQueryParamRange.md:
     last_write_checksum: sha1:873b2566f068505e602fa10c66667c4e786864fb
   docs/Models/Operations/GetAnalyticsVolumesRangeResponse.md:
@@ -1704,7 +1704,7 @@ trackedFiles:
   src/Models/Operations/FaceDetection.php:
     last_write_checksum: sha1:93001dff7a776387ae93909da1740033f55f99be
   src/Models/Operations/FlagRateSpike.php:
-    last_write_checksum: sha1:0a43c851546a171c8be2bbd69dcd38436f22f5e6
+    last_write_checksum: sha1:cfed3f26dd54cd6ade271933b7453c9adfd92fed
   src/Models/Operations/FlaggingMode.php:
     last_write_checksum: sha1:46ef364d7538d4218ea41268c2480610c76ef0a1
   src/Models/Operations/Gambling.php:
@@ -1784,7 +1784,7 @@ trackedFiles:
   src/Models/Operations/GetAnalyticsSummaryResponse.php:
     last_write_checksum: sha1:f6e192e119c974843f848f25ce43478fbd7de839
   src/Models/Operations/GetAnalyticsSummaryResponseBody.php:
-    last_write_checksum: sha1:07052bf2ca03cf051cdaa3c53255f543c22068ce
+    last_write_checksum: sha1:076aca1c78b2a86990cb9a524c421439328d6f0f
   src/Models/Operations/GetAnalyticsVolumesQueryParamRange.php:
     last_write_checksum: sha1:22bbdcdd0c45ca13bbf62f95377e1b695919bdaf
   src/Models/Operations/GetAnalyticsVolumesRangeResponse.php:
@@ -2362,7 +2362,7 @@ trackedFiles:
   src/Rules.php:
     last_write_checksum: sha1:2574824eb848360e582fe9241ad0f8a4075901c2
   src/SDKConfiguration.php:
-    last_write_checksum: sha1:7a2c96473e74708a2efb1208d1a4fc82d62fd39a
+    last_write_checksum: sha1:8640f8d7550468c407a325934ad192ddf4e83a57
   src/Utils/BigDecimalHandler.php:
     last_write_checksum: sha1:2d36b5ae690b042acfcdfe7e7277d44c5055416f
   src/Utils/BigIntHandler.php:
