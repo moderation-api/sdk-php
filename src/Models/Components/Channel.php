@@ -126,7 +126,7 @@ class Channel
     public bool $unicodeSpoofDetectionEnabled;
 
     /**
-     * Seconds between frames captured from a video.
+     * Least seconds between the extra frames captured inside a long video scene.
      *
      * @var float $frameCaptureInterval
      */
@@ -134,7 +134,7 @@ class Channel
     public float $frameCaptureInterval;
 
     /**
-     * The most frames moderated per video.
+     * The most frames moderated per video. Each scene gets a frame first.
      *
      * @var int $maxFramesPerVideo
      */
@@ -142,7 +142,7 @@ class Channel
     public int $maxFramesPerVideo;
 
     /**
-     * Whether frames are spread evenly across the whole video.
+     * Has no effect. Frames are always picked by scene, across the whole video.
      *
      * @var bool $spreadFrames
      */

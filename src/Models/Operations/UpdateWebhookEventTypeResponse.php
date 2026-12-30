@@ -31,4 +31,6 @@ enum UpdateWebhookEventTypeResponse: string
     case CampaignClusterRejected = 'CAMPAIGN_CLUSTER_REJECTED';
     case CampaignNewBrandName = 'CAMPAIGN_NEW_BRAND_NAME';
     case CampaignNewWebsite = 'CAMPAIGN_NEW_WEBSITE';
+    case ContentRejected = 'CONTENT_REJECTED';
+    case ContentAllowed = 'CONTENT_ALLOWED';
 }
